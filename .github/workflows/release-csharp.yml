@@ -8,6 +8,9 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     environment: nuget
+    permissions:
+      id-token: write # NuGet trusted publishing (no API key)
+      contents: read
     defaults:
       run:
         working-directory: packages/csharp
@@ -20,4 +23,9 @@ jobs:
         run: test "cs-v$(grep -oPm1 '(?<=<Version>)[^<]+' src/BnSpellNum/BnSpellNum.csproj)" = "${GITHUB_REF_NAME}"
       - run: dotnet test --nologo
       - run: dotnet pack src/BnSpellNum -c Release --nologo -o out
-      - run: dotnet nuget push "out/*.nupkg" --api-key "${{ secrets.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json
+      - name: Get a short-lived NuGet API key (trusted publishing)
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: sakhadib
+      - run: dotnet nuget push "out/*.nupkg" --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json

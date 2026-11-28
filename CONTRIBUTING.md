@@ -110,7 +110,7 @@ Each package is versioned and released on its own, from a tag:
 | Python | `py-vX.Y.Z` | `release-python.yml` (PyPI trusted publishing) |
 | JS | `js-vX.Y.Z` | `release-js.yml` (npm, provenance; needs `NPM_TOKEN`) |
 | PHP | `php-vX.Y.Z` | `release-php.yml` (split to `ediphasLabs/bnspellnum-php`; needs `PHP_SPLIT_TOKEN`) |
-| C# | `cs-vX.Y.Z` | `release-csharp.yml` (NuGet; needs `NUGET_API_KEY`) |
+| C# | `cs-vX.Y.Z` | `release-csharp.yml` (NuGet trusted publishing) |
 | C++ | `cpp-vX.Y.Z` | `release-cpp.yml` (GitHub release tarball) |
 
 Bump the version in the package manifest first; each workflow checks that the
