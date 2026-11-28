@@ -9,7 +9,7 @@ description = "Spell out numbers in Bangla: words, currency (taka/paisa), ordina
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Ediphas Labs" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["bangla", "bengali", "numbers", "number-to-words", "taka", "i18n", "nlp"]
 classifiers = [
   "Development Status :: 4 - Beta",

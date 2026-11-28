@@ -1,0 +1,31 @@
+name: release-php
+
+# Packagist needs composer.json at a repository root, so packages/php is
+# split into the read-only mirror ediphasLabs/bnspellnum-php on every push to
+# main, and php-v* tags are mirrored there as plain v* tags.
+on:
+  push:
+    branches: [main]
+    paths: ["packages/php/**"]
+    tags: ["php-v*"]
+  workflow_dispatch:
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Split packages/php and push to the mirror
+        env:
+          TOKEN: ${{ secrets.PHP_SPLIT_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          SHA=$(git subtree split --prefix=packages/php HEAD)
+          REMOTE="https://x-access-token:${TOKEN}@github.com/ediphasLabs/bnspellnum-php.git"
+          git push "$REMOTE" "$SHA:refs/heads/main" --force
+          if [[ "$GITHUB_REF" == refs/tags/php-v* ]]; then
+            git push "$REMOTE" "$SHA:refs/tags/${GITHUB_REF_NAME#php-}"
+          fi

@@ -1,0 +1,23 @@
+name: release-csharp
+
+on:
+  push:
+    tags: ["cs-v*"]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: nuget
+    defaults:
+      run:
+        working-directory: packages/csharp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Check tag matches package version
+        run: test "cs-v$(grep -oPm1 '(?<=<Version>)[^<]+' src/BnSpellNum/BnSpellNum.csproj)" = "${GITHUB_REF_NAME}"
+      - run: dotnet test --nologo
+      - run: dotnet pack src/BnSpellNum -c Release --nologo -o out
+      - run: dotnet nuget push "out/*.nupkg" --api-key "${{ secrets.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json
