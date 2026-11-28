@@ -1,0 +1,33 @@
+name: Spelling report
+description: A Bangla word is spelled differently from what you expect
+title: "Spelling: "
+labels: ["spelling"]
+body:
+  - type: input
+    id: input
+    attributes:
+      label: Input and function
+      placeholder: "words(88)"
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Current output
+      placeholder: "অষ্টআশি"
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Expected output
+      placeholder: "আটাশি"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Dictionary, textbook, style guide or other reference for the expected form. Links or page numbers help a lot.
+    validations:
+      required: true

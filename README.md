@@ -1,0 +1,288 @@
+<div align="center">
+
+# bnspellnum
+
+**Spell out numbers in Bangla. One specification, five languages, identical output.**
+
+বারো লাখ পঞ্চাশ হাজার · এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা · উনিশশো একাত্তর · আঠাশে নভেম্বর · ২০২৬
+
+[![conformance](https://github.com/ediphasLabs/bnspellnum/actions/workflows/conformance.yml/badge.svg)](https://github.com/ediphasLabs/bnspellnum/actions/workflows/conformance.yml)
+[![codegen](https://github.com/ediphasLabs/bnspellnum/actions/workflows/codegen-check.yml/badge.svg)](https://github.com/ediphasLabs/bnspellnum/actions/workflows/codegen-check.yml)
+[![spec](https://img.shields.io/badge/spec-1.0.0--rc.1-0b6e4f)](spec/SPEC.md)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[Python](#python) · [JavaScript / TypeScript](#javascript--typescript) · [PHP](#php) · [C#](#c) · [C++](#c-1) · [Live demo](web/index.html) · [Specification](spec/SPEC.md)
+
+</div>
+
+---
+
+```python
+bnspellnum.words(1250000)        # → "বারো লাখ পঞ্চাশ হাজার"
+bnspellnum.currency("1250.50")   # → "এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা"
+bnspellnum.year(1971)            # → "উনিশশো একাত্তর"
+bnspellnum.date(28, 11)          # → "আঠাশে নভেম্বর"
+bnspellnum.ordinal(21)           # → "একুশতম"
+bnspellnum.to_bn_digits("2026")  # → "২০২৬"
+```
+
+## Why bnspellnum?
+
+Bangla number words are irregular. Every number from 0 to 99 has its own word
+(একাত্তর, নিরানব্বই, অষ্টআশি …), large numbers use the Indian system (হাজার, লাখ,
+কোটি), and years, dates and amounts of money are each read differently. Most
+projects end up with a hand-typed table in one language, a few typos, and
+different output on the backend and the frontend.
+
+bnspellnum fixes that:
+
+- **Same output everywhere.** Python, JavaScript/TypeScript, PHP, C# and C++
+  all pass the same [700+ shared test vectors](spec/vectors/), so an invoice
+  rendered by your PHP backend matches the receipt your JS frontend shows.
+- **One source of truth.** Every Bangla string lives in [`spec/data/`](spec/data/)
+  and is generated into each package. Nobody types Bangla by hand in a port.
+- **Zero runtime dependencies** and nothing to compile: `pip`, `npm`,
+  `composer`, NuGet, or a single header for C++.
+- **Any size.** The algorithm works on digit strings, so numbers like
+  `"100000000000000000000000"` (একশো কোটি কোটি কোটি) work in every language
+  without a big-integer library.
+- **Real-world input.** Bangla digits (`"১২,৫০,০০০"`), comma separators in
+  any grouping, surrounding whitespace, and exact decimals.
+- **Money done right.** Taka and paisa with half-up rounding, cheque-style
+  `মাত্র`, and no floating-point surprises.
+
+## Install
+
+| Language | Install | Import |
+|---|---|---|
+| Python ≥ 3.10 | `pip install bnspellnum` | `import bnspellnum` |
+| JavaScript / TypeScript (Node ≥ 18, browsers) | `npm install bnspellnum` | `import { words } from "bnspellnum"` |
+| PHP ≥ 8.1 | `composer require ediphas/bnspellnum` | `use Ediphas\BnSpellNum\BnSpellNum;` |
+| C# (.NET Standard 2.0 / .NET 8) | `dotnet add package BnSpellNum` | `using Ediphas.BnSpellNum;` |
+| C++17, header-only | copy `packages/cpp/include/` or use CMake | `#include <bnspellnum/bnspellnum.hpp>` |
+
+> **Status:** pre-release. The spec is at `1.0.0-rc.1` while the spelling
+> choices in [SPEC § 10](spec/SPEC.md#10-spelling-decisions) get a final
+> review. The first registry release is `0.1.0`.
+
+## Quick start
+
+### Python
+
+```python
+import bnspellnum as bn
+
+bn.words(1250000)                        # 'বারো লাখ পঞ্চাশ হাজার'
+bn.words(200, style="formal")            # 'দুইশত'
+bn.words("-3.25")                        # 'ঋণাত্মক তিন দশমিক দুই পাঁচ'
+bn.words(-7, negative_style="colloquial")  # 'মাইনাস সাত'
+bn.currency("1250.50", cheque=True)      # 'এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা মাত্র'
+bn.ordinal(2), bn.ordinal(2, short=True) # ('দ্বিতীয়', '২য়')
+bn.year(1971), bn.year(2026)             # ('উনিশশো একাত্তর', 'দুই হাজার ছাব্বিশ')
+bn.date(16, 12, 1971)                    # 'ষোলোই ডিসেম্বর উনিশশো একাত্তর'
+bn.date(1, 1, 2026, style="short")       # '১লা জানুয়ারি ২০২৬'
+bn.to_en_digits("১২,৫০,০০০")             # '12,50,000'
+```
+
+`int`, `str` and `decimal.Decimal` are accepted. `float` is rejected; use a
+string or `Decimal` for fractional values so nothing is lost to binary rounding.
+
+### JavaScript / TypeScript
+
+```ts
+import { words, currency, ordinal, year, date, toBnDigits } from "bnspellnum";
+
+words(1250000);                          // "বারো লাখ পঞ্চাশ হাজার"
+words(200, { style: "formal" });         // "দুইশত"
+words(10n ** 21n);                       // "এক কোটি কোটি কোটি"
+currency("1250.50", { cheque: true });   // "এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা মাত্র"
+ordinal(21, { short: true });            // "২১তম"
+year(1971);                              // "উনিশশো একাত্তর"
+date(28, 11, { style: "short" });        // "২৮শে নভেম্বর"
+toBnDigits("2026");                      // "২০২৬"
+```
+
+Ships as ESM, CommonJS and a browser IIFE (`window.bnspellnum`), with full
+type definitions. Accepts safe-integer `number`s, `bigint` and strings.
+
+### PHP
+
+```php
+use Ediphas\BnSpellNum\BnSpellNum;
+
+BnSpellNum::words(1250000);              // "বারো লাখ পঞ্চাশ হাজার"
+BnSpellNum::words('3.25');               // "তিন দশমিক দুই পাঁচ"
+BnSpellNum::currency('1250.50', cheque: true);
+BnSpellNum::ordinal(3, short: true);     // "৩য়"
+BnSpellNum::year(1971);                  // "উনিশশো একাত্তর"
+BnSpellNum::date(21, 2, style: 'spoken'); // "একুশে ফেব্রুয়ারি"
+BnSpellNum::toBnDigits('2026');          // "২০২৬"
+```
+
+Pure PHP string arithmetic: no `bcmath` or `gmp` needed.
+
+### C#
+
+```csharp
+using Ediphas.BnSpellNum;
+
+BnSpell.Words(1250000);                  // "বারো লাখ পঞ্চাশ হাজার"
+BnSpell.Words(200, Style.Formal);        // "দুইশত"
+BnSpell.Currency(1250.50m, cheque: true);
+BnSpell.Ordinal(1);                      // "প্রথম"
+BnSpell.Year(1971);                      // "উনিশশো একাত্তর"
+BnSpell.Date(16, 12, 1971);              // "ষোলোই ডিসেম্বর উনিশশো একাত্তর"
+BnSpell.ToBnDigits("2026");              // "২০২৬"
+```
+
+Overloads for `long`, `BigInteger`, `decimal` (scale is preserved, so
+`1.50m` reads `এক দশমিক পাঁচ শূন্য`) and `string`.
+
+### C++
+
+```cpp
+#include <bnspellnum/bnspellnum.hpp>
+namespace bn = bnspellnum;
+
+bn::words(1250000);                      // "বারো লাখ পঞ্চাশ হাজার"
+bn::words("18446744073709551616");       // any size via the string overload
+bn::currency("1250.50", /*cheque=*/true);
+bn::ordinal(11);                         // "এগারোতম"
+bn::year(1971);                          // "উনিশশো একাত্তর"
+bn::date(28, 11, std::nullopt, bn::DateStyle::short_form); // "২৮শে নভেম্বর"
+bn::to_bn_digits("2026");                // "২০২৬"
+```
+
+All functions return UTF-8 `std::string`. With CMake:
+
+```cmake
+add_subdirectory(bnspellnum/packages/cpp)   # or FetchContent
+target_link_libraries(your_app PRIVATE bnspellnum::bnspellnum)
+```
+
+## API
+
+Every package exposes the same seven functions with idiomatic names.
+
+| Function | Python / C++ | JS / TS / PHP | C# |
+|---|---|---|---|
+| Cardinal | `words(n, style, negative_style)` | `words(n, {style, negativeStyle})` | `Words(n, Style, Style)` |
+| Ordinal | `ordinal(n, short)` | `ordinal(n, {short})` | `Ordinal(n, shortForm)` |
+| Year | `year(n, mode)` | `year(n, {mode})` | `Year(n, YearMode)` |
+| Date | `date(day, month, year, style)` | `date(day, month, {year, style})` | `Date(day, month, year, DateStyle)` |
+| Currency | `currency(amount, cheque, style)` | `currency(amount, {cheque, style})` | `Currency(amount, cheque, Style)` |
+| Digits | `to_bn_digits(s)`, `to_en_digits(s)` | `toBnDigits(s)`, `toEnDigits(s)` | `ToBnDigits(s)`, `ToEnDigits(s)` |
+
+PHP uses positional or named arguments (`currency('5', cheque: true)`) instead of an options object.
+
+### Options
+
+| Option | Values | Default | Effect |
+|---|---|---|---|
+| `style` | `colloquial`, `formal` | `colloquial` | hundred as `শো` (দুইশো) or `শত` (দুইশত) |
+| `negative_style` | `formal`, `colloquial` | `formal` | negative sign as `ঋণাত্মক` or `মাইনাস` |
+| `short` (ordinal) | `true`, `false` | `false` | `দ্বিতীয়` → `২য়`, `এগারোতম` → `১১তম` |
+| `mode` (year) | `auto`, `cardinal` | `auto` | `auto` reads 1100–1999 as hundreds: `উনিশশো একাত্তর` |
+| `style` (date) | `spoken`, `short` | `spoken` | `আঠাশে নভেম্বর` or `২৮শে নভেম্বর` |
+| `cheque` | `true`, `false` | `false` | appends `মাত্র` |
+
+### What you get
+
+| Input | Call | Output |
+|---|---|---|
+| `0` | `words` | শূন্য |
+| `101` | `words` | একশো এক |
+| `99999` | `words` | নিরানব্বই হাজার নয়শো নিরানব্বই |
+| `10000000` | `words` | এক কোটি |
+| `1000000000000` | `words` | এক লাখ কোটি |
+| `"1.50"` | `words` | এক দশমিক পাঁচ শূন্য |
+| `"0.999"` | `currency` | এক টাকা |
+| `"0.75"` | `currency` | পঁচাত্তর পয়সা |
+| `1` / `4` / `11` | `ordinal` | প্রথম / চতুর্থ / এগারোতম |
+| `1905` / `2000` | `year` | উনিশশো পাঁচ / দুই হাজার |
+| `(1, 1)` / `(4, 7)` / `(19, 7)` | `date` | পহেলা জানুয়ারি / চৌঠা জুলাই / উনিশে জুলাই |
+
+### Input rules
+
+- Integers in the language's native type, or strings. Strings are the exact path
+  for decimals and very large numbers.
+- Strings may use ASCII or Bangla digits (or both), an optional leading `-`,
+  `,` thousands separators in any grouping (`12,50,000` or `1,250,000`) and one
+  `.` with digits after it. Surrounding whitespace is ignored.
+- Native floating-point values are rejected so a currency amount never silently
+  becomes `0.30000000000000004`.
+
+### Errors
+
+Every package raises two error types with a shared base class:
+
+| Error | Raised when | Python | JS / TS | PHP | C# | C++ |
+|---|---|---|---|---|---|---|
+| InvalidInput | malformed input or unknown option | `InvalidInputError` | `InvalidInputError` | `InvalidInputException` | `InvalidInputException` | `invalid_input_error` |
+| OutOfRange | valid but not allowed (`ordinal(0)`, `date(30, 2)`, negative money) | `OutOfRangeError` | `OutOfRangeError` | `OutOfRangeException` | `OutOfRangeException` | `out_of_range_error` |
+
+Base classes: `BnSpellNumError` (Python, JS; also a `ValueError` in Python),
+`BnSpellNumException` (PHP, C#; both are `InvalidArgumentException` /
+`ArgumentException`), `bnspellnum::error` (C++, a `std::invalid_argument`).
+
+## How it works
+
+```
+spec/
+├── SPEC.md           the algorithm and every rule, in pseudocode
+├── data/*.json       every Bangla word: the single source of truth
+└── vectors/*.json    700+ conformance cases: input → expected output or error
+codegen/generate.py   spec/data → a table file in each package
+packages/
+├── python/  js/  php/  csharp/  cpp/    thin native ports (~250 lines each)
+web/index.html        offline demo built from the JS package
+```
+
+Each port is a short, structurally parallel translation of
+[`SPEC.md`](spec/SPEC.md). Its word tables are generated from `spec/data`, and
+its test suite reads `spec/vectors` directly. CI runs every port against every
+vector on each push, and fails if a generated file is stale or was edited by
+hand.
+
+The core idea fits in a few lines. Split the digit string into crore groups
+from the right, recurse on everything above the last seven digits, and look the
+remaining two-digit chunks up in the 0–99 table:
+
+```
+1,23,45,67,890  →  [123] কোটি  [45] লাখ  [67] হাজার  [8]শো  [90]
+                →  একশো তেইশ কোটি পঁয়তাল্লিশ লাখ সাতষট্টি হাজার আটশো নব্বই
+```
+
+## Spelling
+
+Bangla number spellings vary between dictionaries, textbooks and newspapers.
+bnspellnum uses the forms most common in Bangladeshi schoolbooks and print, and
+documents every choice in [SPEC § 10](spec/SPEC.md#10-spelling-decisions)
+(for example উনত্রিশ rather than ঊনত্রিশ, and আঠাশ rather than আটাশ).
+
+If you think a spelling is wrong, please
+[open a spelling report](https://github.com/ediphasLabs/bnspellnum/issues/new?template=spelling.yml)
+with a source. A fix is a one-line change in `spec/data`, and it reaches all
+five languages at once.
+
+## Contributing
+
+Contributions are welcome: new test vectors, spelling reports, bug fixes, and
+ports to new languages. See [CONTRIBUTING.md](CONTRIBUTING.md). The short
+version is:
+
+1. Behaviour changes start in `spec/SPEC.md` and `spec/vectors/`, never in a port.
+2. Bangla text changes go in `spec/data/`, followed by `python codegen/generate.py`.
+3. Every port must pass 100% of the vectors.
+
+## Roadmap
+
+- [x] Cardinals, decimals, negatives, ordinals, years, dates, currency, digit conversion
+- [x] Python, JavaScript/TypeScript, PHP, C#, C++
+- [ ] Spelling sign-off and spec 1.0.0
+- [ ] First releases on PyPI, npm, Packagist and NuGet
+- [ ] `parse("এক হাজার দুইশো") → 1200` (v2)
+
+## License
+
+[MIT](LICENSE) © Ediphas Labs
