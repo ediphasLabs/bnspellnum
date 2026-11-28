@@ -36,7 +36,7 @@ def call(fn, inp, opt):
     raise AssertionError(f"unknown function {fn}")
 
 
-@pytest.mark.parametrize("fn,case", _cases())
+@pytest.mark.parametrize("fn,case", list(_cases()))
 def test_vector(fn, case):
     if "error" in case:
         with pytest.raises(ERRORS[case["error"]]):
