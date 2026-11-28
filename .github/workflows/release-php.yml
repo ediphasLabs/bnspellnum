@@ -21,6 +21,10 @@ jobs:
         env:
           TOKEN: ${{ secrets.PHP_SPLIT_TOKEN }}
         run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::PHP_SPLIT_TOKEN is not configured; skipping the Packagist mirror push."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           SHA=$(git subtree split --prefix=packages/php HEAD)
