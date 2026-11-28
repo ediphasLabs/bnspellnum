@@ -10,6 +10,12 @@
 [![codegen](https://github.com/ediphasLabs/bnspellnum/actions/workflows/codegen-check.yml/badge.svg)](https://github.com/ediphasLabs/bnspellnum/actions/workflows/codegen-check.yml)
 [![spec](https://img.shields.io/badge/spec-1.0.0-0b6e4f)](spec/SPEC.md)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+<br>
+[![PyPI](https://img.shields.io/pypi/v/bnspellnum?label=PyPI)](https://pypi.org/project/bnspellnum/)
+[![npm](https://img.shields.io/npm/v/bnspellnum?label=npm)](https://www.npmjs.com/package/bnspellnum)
+[![Packagist](https://img.shields.io/packagist/v/ediphas/bnspellnum?label=Packagist)](https://packagist.org/packages/ediphas/bnspellnum)
+[![NuGet](https://img.shields.io/nuget/v/BnSpellNum?label=NuGet)](https://www.nuget.org/packages/BnSpellNum)
+[![C++ release](https://img.shields.io/github/v/release/ediphasLabs/bnspellnum?filter=cpp-*&label=C%2B%2B)](https://github.com/ediphasLabs/bnspellnum/releases)
 
 [Python](#python) · [JavaScript / TypeScript](#javascript--typescript) · [PHP](#php) · [C#](#c) · [C++](#c-1) · [Live demo](web/index.html) · [Specification](spec/SPEC.md)
 
@@ -59,11 +65,10 @@ bnspellnum fixes that:
 | JavaScript / TypeScript (Node ≥ 18, browsers) | `npm install bnspellnum` | `import { words } from "bnspellnum"` |
 | PHP ≥ 8.1 | `composer require ediphas/bnspellnum` | `use Ediphas\BnSpellNum\BnSpellNum;` |
 | C# (.NET Standard 2.0 / .NET 8) | `dotnet add package BnSpellNum` | `using Ediphas.BnSpellNum;` |
-| C++17, header-only | copy `packages/cpp/include/` or use CMake | `#include <bnspellnum/bnspellnum.hpp>` |
+| C++17, header-only | [release tarball](https://github.com/ediphasLabs/bnspellnum/releases), or CMake | `#include <bnspellnum/bnspellnum.hpp>` |
 
-> **Status:** the spec is frozen at `1.0.0`, and its spelling choices
-> ([SPEC § 10](spec/SPEC.md#10-spelling-decisions)) are signed off. The first
-> registry release of each package is `0.1.0`.
+> **Status:** every package is at `0.1.0` and implements spec `1.0.0`, whose
+> spelling choices ([SPEC § 10](spec/SPEC.md#10-spelling-decisions)) are signed off.
 
 ## Quick start
 
@@ -280,7 +285,7 @@ version is:
 - [x] Cardinals, decimals, negatives, ordinals, years, dates, currency, digit conversion
 - [x] Python, JavaScript/TypeScript, PHP, C#, C++
 - [x] Spelling sign-off and spec 1.0.0
-- [ ] First releases on PyPI, npm, Packagist and NuGet
+- [x] First releases on PyPI, npm, Packagist, NuGet and GitHub (C++)
 - [ ] `parse("এক হাজার দুইশো") → 1200` (v2)
 
 ## License

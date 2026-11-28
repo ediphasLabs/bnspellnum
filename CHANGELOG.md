@@ -4,7 +4,9 @@ All notable changes to the specification and packages are recorded here.
 Packages follow [Semantic Versioning](https://semver.org/); the spec version is
 in [`spec/VERSION`](spec/VERSION).
 
-## Unreleased — spec 1.0.0, packages 0.1.0
+## 0.1.0 — 2026-11-28 (spec 1.0.0)
+
+First release on PyPI, npm, Packagist, NuGet and GitHub Releases (C++).
 
 ### Spec
 - Frozen at 1.0.0. Spelling decisions signed off: উন‑ prefix (উনত্রিশ …
