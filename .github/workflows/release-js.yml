@@ -1,5 +1,8 @@
 name: release-js
 
+# Publishes with npm trusted publishing (OIDC): no NPM_TOKEN is stored.
+# Configured on npmjs.com → bnspellnum → Settings → Trusted Publisher
+# (ediphasLabs/bnspellnum, release-js.yml, environment "npm").
 on:
   push:
     tags: ["js-v*"]
@@ -9,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: npm
     permissions:
-      id-token: write # npm provenance
+      id-token: write # npm trusted publishing + provenance
       contents: read
     defaults:
       run:
@@ -20,9 +23,9 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
+      - name: Trusted publishing needs npm >= 11.5.1
+        run: npm install -g npm@latest
       - name: Check tag matches package version
         run: test "js-v$(node -p 'require("./package.json").version')" = "${GITHUB_REF_NAME}"
       - run: npm ci
-      - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - run: npm publish --access public

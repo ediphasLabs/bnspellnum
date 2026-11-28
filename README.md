@@ -17,7 +17,7 @@
 [![NuGet](https://img.shields.io/nuget/v/BnSpellNum?label=NuGet)](https://www.nuget.org/packages/BnSpellNum)
 [![C++ release](https://img.shields.io/github/v/release/ediphasLabs/bnspellnum?filter=cpp-*&label=C%2B%2B)](https://github.com/ediphasLabs/bnspellnum/releases)
 
-[Python](#python) · [JavaScript / TypeScript](#javascript--typescript) · [PHP](#php) · [C#](#c) · [C++](#c-1) · [Live demo](web/index.html) · [Specification](spec/SPEC.md)
+**[Documentation & playground](https://ediphaslabs.github.io/bnspellnum/)** · [Install](#install) · [Quick start](#quick-start) · [Specification](spec/SPEC.md)
 
 </div>
 
@@ -59,16 +59,56 @@ bnspellnum fixes that:
 
 ## Install
 
-| Language | Install | Import |
-|---|---|---|
-| Python ≥ 3.10 | `pip install bnspellnum` | `import bnspellnum` |
-| JavaScript / TypeScript (Node ≥ 18, browsers) | `npm install bnspellnum` | `import { words } from "bnspellnum"` |
-| PHP ≥ 8.1 | `composer require ediphas/bnspellnum` | `use Ediphas\BnSpellNum\BnSpellNum;` |
-| C# (.NET Standard 2.0 / .NET 8) | `dotnet add package BnSpellNum` | `using Ediphas.BnSpellNum;` |
-| C++17, header-only | [release tarball](https://github.com/ediphasLabs/bnspellnum/releases), or CMake | `#include <bnspellnum/bnspellnum.hpp>` |
+**Python** (3.10+) · [PyPI](https://pypi.org/project/bnspellnum/) · [docs](https://ediphaslabs.github.io/bnspellnum/python.html)
 
-> **Status:** every package is at `0.1.0` and implements spec `1.0.0`, whose
-> spelling choices ([SPEC § 10](spec/SPEC.md#10-spelling-decisions)) are signed off.
+```bash
+pip install bnspellnum
+```
+
+**JavaScript / TypeScript** (Node 18+, browsers) · [npm](https://www.npmjs.com/package/bnspellnum) · [docs](https://ediphaslabs.github.io/bnspellnum/javascript.html)
+
+```bash
+npm install bnspellnum
+```
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/bnspellnum/dist/index.global.js"></script>
+```
+
+**PHP** (8.1+) · [Packagist](https://packagist.org/packages/ediphas/bnspellnum) · [docs](https://ediphaslabs.github.io/bnspellnum/php.html)
+
+```bash
+composer require ediphas/bnspellnum
+```
+
+**C# / .NET** (.NET Standard 2.0, .NET 8) · [NuGet](https://www.nuget.org/packages/BnSpellNum) · [docs](https://ediphaslabs.github.io/bnspellnum/csharp.html)
+
+```bash
+dotnet add package BnSpellNum
+```
+
+**C++** (C++17, header-only) · [Releases](https://github.com/ediphasLabs/bnspellnum/releases) · [docs](https://ediphaslabs.github.io/bnspellnum/cpp.html)
+
+```bash
+curl -L https://github.com/ediphasLabs/bnspellnum/releases/download/cpp-v0.1.0/bnspellnum-cpp-0.1.0.tar.gz | tar xz
+# then add bnspellnum-cpp-0.1.0/include to your include path
+```
+
+or with CMake:
+
+```cmake
+include(FetchContent)
+FetchContent_Declare(bnspellnum
+  GIT_REPOSITORY https://github.com/ediphasLabs/bnspellnum.git
+  GIT_TAG        cpp-v0.1.0
+  SOURCE_SUBDIR  packages/cpp)
+FetchContent_MakeAvailable(bnspellnum)
+target_link_libraries(your_app PRIVATE bnspellnum::bnspellnum)
+```
+
+> Every package implements spec `1.0.0`, whose spelling choices
+> ([SPEC § 10](spec/SPEC.md#10-spelling-decisions)) are signed off, so the same
+> input gives the same output in every language.
 
 ## Quick start
 
@@ -158,14 +198,12 @@ bn::date(28, 11, std::nullopt, bn::DateStyle::short_form); // "২৮শে ন�
 bn::to_bn_digits("2026");                // "২০২৬"
 ```
 
-All functions return UTF-8 `std::string`. With CMake:
-
-```cmake
-add_subdirectory(bnspellnum/packages/cpp)   # or FetchContent
-target_link_libraries(your_app PRIVATE bnspellnum::bnspellnum)
-```
+All functions return UTF-8 `std::string`.
 
 ## API
+
+Full per-language documentation, with a live playground, is at **[ediphaslabs.github.io/bnspellnum](https://ediphaslabs.github.io/bnspellnum/)**.
+
 
 Every package exposes the same seven functions with idiomatic names.
 
@@ -240,7 +278,7 @@ spec/
 codegen/generate.py   spec/data → a table file in each package
 packages/
 ├── python/  js/  php/  csharp/  cpp/    thin native ports (~250 lines each)
-web/index.html        offline demo built from the JS package
+docs/                 documentation website (GitHub Pages), built by docs/build.py
 ```
 
 Each port is a short, structurally parallel translation of

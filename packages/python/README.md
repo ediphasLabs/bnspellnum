@@ -30,5 +30,4 @@ bn.to_en_digits("১২,৫০,০০০")         # '12,50,000'
   `BnSpellNumError` (itself a `ValueError`).
 - Fully typed (`py.typed`).
 
-Full documentation, options and spelling decisions are in the
-[project README](https://github.com/ediphasLabs/bnspellnum#readme). MIT © Ediphas Labs.
+Full documentation, with a live playground: **[ediphaslabs.github.io/bnspellnum](https://ediphaslabs.github.io/bnspellnum/python.html)**. MIT © Ediphas Labs.

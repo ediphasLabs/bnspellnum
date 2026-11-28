@@ -32,4 +32,4 @@ BnSpellNum::toBnDigits('2026');                // "২০২৬"
 - Errors: `InvalidInputException` and `OutOfRangeException`, both extending
   `BnSpellNumException` (an `\InvalidArgumentException`).
 
-Full documentation is in the [project README](https://github.com/ediphasLabs/bnspellnum#readme). MIT © Ediphas Labs.
+Full documentation, with a live playground: **[ediphaslabs.github.io/bnspellnum](https://ediphaslabs.github.io/bnspellnum/php.html)**. MIT © Ediphas Labs.

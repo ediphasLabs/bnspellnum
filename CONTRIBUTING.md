@@ -78,10 +78,12 @@ cd packages/csharp && dotnet test
 cd packages/cpp && cmake -S . -B build && cmake --build build && ctest --test-dir build --output-on-failure
 ```
 
-Rebuild the demo after changing the JS package:
+Rebuild the documentation site after changing the JS package or the docs
+content (`docs/build.py`). GitHub Pages serves `docs/` from `main`:
 
 ```bash
-cd packages/js && npm run build && cd ../.. && python web/build.py
+cd packages/js && npm run build && cd ../.. && python docs/build.py
+python -m http.server 8765 --directory docs   # preview at http://localhost:8765
 ```
 
 ## Adding a language
@@ -96,7 +98,7 @@ package manager with no native build step.
    - a test runner that reads `spec/vectors/*.json` directly and fails on any
      mismatch, plus a check that more than 500 cases were found.
 3. Add a job to `.github/workflows/conformance.yml`.
-4. Add the language to the root README tables.
+4. Add the language to the root README and to `docs/build.py` (a page and the install tabs).
 
 The digit-string algorithm means no big-integer support is needed: only the
 last seven digits are ever turned into a machine integer.
@@ -108,7 +110,7 @@ Each package is versioned and released on its own, from a tag:
 | Package | Tag | Workflow |
 |---|---|---|
 | Python | `py-vX.Y.Z` | `release-python.yml` (PyPI trusted publishing) |
-| JS | `js-vX.Y.Z` | `release-js.yml` (npm, provenance; needs `NPM_TOKEN`) |
+| JS | `js-vX.Y.Z` | `release-js.yml` (npm trusted publishing, with provenance) |
 | PHP | `php-vX.Y.Z` | `release-php.yml` (split to `ediphasLabs/bnspellnum-php`; needs `PHP_SPLIT_TOKEN`) |
 | C# | `cs-vX.Y.Z` | `release-csharp.yml` (NuGet trusted publishing) |
 | C++ | `cpp-vX.Y.Z` | `release-cpp.yml` (GitHub release tarball) |

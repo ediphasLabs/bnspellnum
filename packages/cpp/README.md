@@ -47,4 +47,4 @@ bn::to_bn_digits("2026");                    // "২০২৬"
 cmake -S . -B build && cmake --build build && ctest --test-dir build --output-on-failure
 ```
 
-Full documentation is in the [project README](https://github.com/ediphasLabs/bnspellnum#readme). MIT © Ediphas Labs.
+Full documentation, with a live playground: **[ediphaslabs.github.io/bnspellnum](https://ediphaslabs.github.io/bnspellnum/cpp.html)**. MIT © Ediphas Labs.

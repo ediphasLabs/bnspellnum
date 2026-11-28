@@ -5,7 +5,7 @@
 import * as T from "./tables";
 
 export { SPEC_VERSION } from "./tables";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export type NumberInput = number | bigint | string;
 export type Style = "colloquial" | "formal";

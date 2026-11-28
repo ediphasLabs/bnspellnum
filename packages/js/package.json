@@ -1,11 +1,11 @@
 {
   "name": "bnspellnum",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Spell out numbers in Bangla: words, currency (taka/paisa), ordinals, years and dates. Zero dependencies.",
   "keywords": ["bangla", "bengali", "numbers", "number-to-words", "taka", "i18n", "spell", "bn"],
   "license": "MIT",
   "author": "Ediphas Labs",
-  "homepage": "https://github.com/ediphasLabs/bnspellnum#readme",
+  "homepage": "https://ediphaslabs.github.io/bnspellnum/",
   "repository": { "type": "git", "url": "git+https://github.com/ediphasLabs/bnspellnum.git", "directory": "packages/js" },
   "bugs": "https://github.com/ediphasLabs/bnspellnum/issues",
   "type": "module",

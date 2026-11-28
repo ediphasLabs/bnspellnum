@@ -27,7 +27,7 @@ toEnDigits("১২,৫০,০০০");               // "12,50,000"
 In the browser without a bundler:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/bnspellnum@0.1.0/dist/index.global.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bnspellnum@0.1.1/dist/index.global.js"></script>
 <script>console.log(bnspellnum.words(2026));</script>
 ```
 
@@ -37,4 +37,4 @@ In the browser without a bundler:
 - Errors: `InvalidInputError` and `OutOfRangeError`, both extending
   `BnSpellNumError` with a `code` property.
 
-Full documentation is in the [project README](https://github.com/ediphasLabs/bnspellnum#readme). MIT © Ediphas Labs.
+Full documentation, with a live playground: **[ediphaslabs.github.io/bnspellnum](https://ediphaslabs.github.io/bnspellnum/javascript.html)**. MIT © Ediphas Labs.

@@ -28,4 +28,4 @@ BnSpell.ToBnDigits("2026");                // "২০২৬"
 - Errors: `InvalidInputException` and `OutOfRangeException`, both deriving from
   `BnSpellNumException` (an `ArgumentException`), with a `Code` property.
 
-Full documentation is in the [project README](https://github.com/ediphasLabs/bnspellnum#readme). MIT © Ediphas Labs.
+Full documentation, with a live playground: **[ediphaslabs.github.io/bnspellnum](https://ediphaslabs.github.io/bnspellnum/csharp.html)**. MIT © Ediphas Labs.

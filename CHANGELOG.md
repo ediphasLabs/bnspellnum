@@ -4,6 +4,11 @@ All notable changes to the specification and packages are recorded here.
 Packages follow [Semantic Versioning](https://semver.org/); the spec version is
 in [`spec/VERSION`](spec/VERSION).
 
+## JS 0.1.1 — 2026-11-28 (spec 1.0.0)
+
+- No code changes. The package README and homepage now point to the documentation
+  site, and this is the first release published from CI with npm trusted publishing.
+
 ## 0.1.0 — 2026-11-28 (spec 1.0.0)
 
 First release on PyPI, npm, Packagist, NuGet and GitHub Releases (C++).
@@ -21,4 +26,4 @@ First release on PyPI, npm, Packagist, NuGet and GitHub Releases (C++).
 - Ports for Python, JavaScript/TypeScript, PHP, C# and header-only C++17.
 - `codegen/generate.py`, which generates every port's tables from `spec/data`.
 - CI: a conformance matrix over all five ports, plus a codegen freshness check.
-- Offline single-file demo in `web/index.html`.
+- Documentation website with a live playground at https://ediphaslabs.github.io/bnspellnum/ (`docs/`).

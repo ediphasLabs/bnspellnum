@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript / TypeScript · bnspellnum</title>
+<meta name="description" content="bnspellnum on npm. ESM, CommonJS and a browser build, with TypeScript types. Zero dependencies.">
+<meta property="og:title" content="JavaScript / TypeScript · bnspellnum">
+<meta property="og:description" content="bnspellnum on npm. ESM, CommonJS and a browser build, with TypeScript types. Zero dependencies.">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6e4f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E0%A7%A7%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html"><span class="logo">১</span>bnspellnum</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="reference.html">Reference</a><a href="python.html">Python</a><a href="javascript.html" class=on>JavaScript / TS</a><a href="php.html">PHP</a><a href="csharp.html">C#</a><a href="cpp.html">C++</a></nav>
+  <a class="gh" href="https://github.com/ediphasLabs/bnspellnum" aria-label="GitHub repository"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+</div></header>
+<div class="doc">
+  <aside class="toc"><h4>On this page</h4><a href="#install">Install</a><a href="#quick-start">Quick start</a><a href="#api">API</a><a href="#input-types">Input types</a><a href="#errors">Errors</a><a href="#more">More</a></aside>
+  <article><h1>JavaScript / TypeScript</h1><p class="lede"><code>bnspellnum</code> on npm. ESM, CommonJS and a browser build, with TypeScript types. Zero dependencies.</p><h2 id="install">Install</h2><p>Node 18 or newer, or any modern browser. <a href="https://www.npmjs.com/package/bnspellnum">npmjs.com/package/bnspellnum</a></p><div class="code"><pre data-lang="bash"><code>npm install bnspellnum</code></pre></div><h2 id="quick-start">Quick start</h2><div class="code"><pre data-lang="ts"><code>import { words, currency, ordinal, year, date, toBnDigits, toEnDigits } from "bnspellnum";
+<span class="c">// or: const { words } = require("bnspellnum");</span>
+
+words(1250000);                          <span class="c">// <span class="bnout">বারো লাখ পঞ্চাশ হাজার</span></span>
+words(200, { style: "formal" });         <span class="c">// <span class="bnout">দুইশত</span></span>
+words("-3.25");                          <span class="c">// <span class="bnout">ঋণাত্মক তিন দশমিক দুই পাঁচ</span></span>
+words(-7, { negativeStyle: "colloquial" }); <span class="c">// <span class="bnout">মাইনাস সাত</span></span>
+words(10n ** 21n);                       <span class="c">// <span class="bnout">এক কোটি কোটি কোটি</span></span>
+currency("1250.50", { cheque: true });   <span class="c">// <span class="bnout">এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা মাত্র</span></span>
+ordinal(21, { short: true });            <span class="c">// <span class="bnout">২১তম</span></span>
+year(1971);                              <span class="c">// <span class="bnout">উনিশশো একাত্তর</span></span>
+date(16, 12, { year: 1971 });            <span class="c">// <span class="bnout">ষোলোই ডিসেম্বর উনিশশো একাত্তর</span></span>
+date(28, 11, { style: "short" });        <span class="c">// <span class="bnout">২৮শে নভেম্বর</span></span>
+toEnDigits("<span class="bnout">১২</span>,<span class="bnout">৫০</span>,<span class="bnout">০০০</span>");                 <span class="c">// 12,50,000</span></code></pre></div><h2 id="api">API</h2><div class="tbl"><table><thead><tr><th>Signature</th><th>Returns</th></tr></thead><tbody><tr><td><code>words(n, { style?, negativeStyle? })</code></td><td><code>string</code></td></tr><tr><td><code>ordinal(n, { short? })</code></td><td><code>string</code></td></tr><tr><td><code>year(n, { mode? })</code></td><td><code>string</code></td></tr><tr><td><code>date(day, month, { year?, style? })</code></td><td><code>string</code></td></tr><tr><td><code>currency(amount, { cheque?, style? })</code></td><td><code>string</code></td></tr><tr><td><code>toBnDigits(s)</code>, <code>toEnDigits(s)</code></td><td><code>string</code></td></tr><tr><td><code>SPEC_VERSION</code>, <code>VERSION</code></td><td><code>string</code></td></tr></tbody></table></div><h2 id="input-types">Input types</h2><p>Numbers accept a safe-integer <code>number</code>, a <code>bigint</code> or a <code>string</code>. A <code>number</code> that is not a safe integer (<code>1.5</code>, <code>2 ** 53</code>, <code>NaN</code>) throws <code>InvalidInputError</code>, so pass decimals and money as strings. Types for every option are exported (<code>WordsOptions</code>, <code>DateOptions</code> …).</p><h3>In the browser</h3><div class="code"><pre data-lang="html"><code>&lt;script src="https://cdn.jsdelivr.net/npm/bnspellnum@0.1.1/dist/index.global.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  document.title = bnspellnum.words(2026);   <span class="c">// <span class="bnout">দুই হাজার ছাব্বিশ</span></span>
+&lt;/script&gt;</code></pre></div><h2 id="errors">Errors</h2><div class="code"><pre data-lang="ts"><code>import { date, OutOfRangeError, BnSpellNumError } from "bnspellnum";
+
+try {
+  date(30, 2);
+} catch (e) {
+  if (e instanceof OutOfRangeError) console.log(e.code, e.message); <span class="c">// "OutOfRange" ...</span>
+  <span class="c">// every error is also an instanceof BnSpellNumError</span>
+}</code></pre></div><h2 id="more">More</h2><ul>
+<li><a href="reference.html">Reference</a>: options, examples, input rules and spelling shared by every package.</li>
+<li><a href="https://github.com/ediphasLabs/bnspellnum/tree/main/packages/js">Source on GitHub</a>, and the <a href="https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md">specification</a> it implements (spec 1.0.0).</li>
+</ul></article>
+</div>
+<footer class="foot"><div class="wrap">
+  <span>bnspellnum · spec 1.0.0 · MIT © Ediphas Labs</span>
+  <span><a href="https://github.com/ediphasLabs/bnspellnum">GitHub</a> · <a href="https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md">Specification</a> · <a href="https://github.com/ediphasLabs/bnspellnum/issues/new?template=spelling.yml">Report a spelling</a></span>
+</div></footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

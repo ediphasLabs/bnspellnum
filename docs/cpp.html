@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ · bnspellnum</title>
+<meta name="description" content="Header-only C++17. No dependencies, UTF-8 std::string output.">
+<meta property="og:title" content="C++ · bnspellnum">
+<meta property="og:description" content="Header-only C++17. No dependencies, UTF-8 std::string output.">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6e4f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E0%A7%A7%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html"><span class="logo">১</span>bnspellnum</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="reference.html">Reference</a><a href="python.html">Python</a><a href="javascript.html">JavaScript / TS</a><a href="php.html">PHP</a><a href="csharp.html">C#</a><a href="cpp.html" class=on>C++</a></nav>
+  <a class="gh" href="https://github.com/ediphasLabs/bnspellnum" aria-label="GitHub repository"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+</div></header>
+<div class="doc">
+  <aside class="toc"><h4>On this page</h4><a href="#install">Install</a><a href="#quick-start">Quick start</a><a href="#api">API</a><a href="#input-types">Input types</a><a href="#errors">Errors</a><a href="#cmake">CMake</a><a href="#more">More</a></aside>
+  <article><h1>C++</h1><p class="lede">Header-only C++17. No dependencies, UTF-8 <code>std::string</code> output.</p><h2 id="install">Install</h2><p>A C++17 compiler (GCC, Clang or MSVC). Download the release, or use CMake. <a href="https://github.com/ediphasLabs/bnspellnum/releases">GitHub releases</a></p><div class="code"><pre data-lang="bash"><code>curl -L https://github.com/ediphasLabs/bnspellnum/releases/download/cpp-v0.1.0/bnspellnum-cpp-0.1.0.tar.gz | tar xz</code></pre></div><h2 id="quick-start">Quick start</h2><div class="code"><pre data-lang="cpp"><code>#include &lt;bnspellnum/bnspellnum.hpp&gt;
+namespace bn = bnspellnum;
+
+bn::words(1250000);                            <span class="c">// <span class="bnout">বারো লাখ পঞ্চাশ হাজার</span></span>
+bn::words(200, bn::Style::formal);             <span class="c">// <span class="bnout">দুইশত</span></span>
+bn::words("18446744073709551616");             <span class="c">// any size via the string overload</span>
+bn::currency("1250.50", /*cheque=*/true);      <span class="c">// <span class="bnout">এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা মাত্র</span></span>
+bn::ordinal(2, /*short_form=*/true);           <span class="c">// <span class="bnout">২য়</span></span>
+bn::year(1971);                                <span class="c">// <span class="bnout">উনিশশো একাত্তর</span></span>
+bn::date(16, 12, 1971);                        <span class="c">// <span class="bnout">ষোলোই ডিসেম্বর উনিশশো একাত্তর</span></span>
+bn::date(28, 11, std::nullopt, bn::DateStyle::short_form);  <span class="c">// <span class="bnout">২৮শে নভেম্বর</span></span>
+bn::to_bn_digits("2026");                      <span class="c">// <span class="bnout">২০২৬</span></span></code></pre></div><h2 id="api">API</h2><div class="tbl"><table><thead><tr><th>Signature</th><th>Returns</th></tr></thead><tbody><tr><td><code>words(Int | std::string_view n, Style style = colloquial, Style negative_style = formal)</code></td><td><code>std::string</code></td></tr><tr><td><code>ordinal(Int | std::string_view n, bool short_form = false)</code></td><td><code>std::string</code></td></tr><tr><td><code>year(Int | std::string_view n, YearMode mode = automatic)</code></td><td><code>std::string</code></td></tr><tr><td><code>date(long long day, long long month, std::optional&lt;long long&gt; year = {}, DateStyle style = spoken)</code> (also <code>string_view</code> overload)</td><td><code>std::string</code></td></tr><tr><td><code>currency(Int | std::string_view amount, bool cheque = false, Style style = colloquial)</code></td><td><code>std::string</code></td></tr><tr><td><code>to_bn_digits(Int | std::string_view)</code>, <code>to_en_digits(std::string_view)</code></td><td><code>std::string</code></td></tr><tr><td><code>bnspellnum::VERSION</code>, <code>bnspellnum::SPEC_VERSION</code></td><td><code>const char*</code></td></tr></tbody></table></div><h2 id="input-types">Input types</h2><p><code>Int</code> is any integral type except <code>bool</code> and character types. Strings are UTF-8 and may use Bangla digits. The headers are pure ASCII (Bangla text is stored as octal escapes), so the source encoding of your project doesn't matter. On Windows, set the console to UTF-8 (<code>chcp 65001</code>) before printing.</p><h2 id="errors">Errors</h2><div class="code"><pre data-lang="cpp"><code>try {
+    bn::date(30, 2);
+} catch (const bn::out_of_range_error&amp; e) {   <span class="c">// derives from bn::error, a std::invalid_argument</span>
+    std::cerr &lt;&lt; e.what() &lt;&lt; '\n';
+}</code></pre></div><h2 id="cmake">CMake</h2><div class="code"><pre data-lang="cmake"><code>include(FetchContent)
+FetchContent_Declare(bnspellnum
+  GIT_REPOSITORY https://github.com/ediphasLabs/bnspellnum.git
+  GIT_TAG        cpp-v0.1.0
+  SOURCE_SUBDIR  packages/cpp)
+FetchContent_MakeAvailable(bnspellnum)
+
+target_link_libraries(your_app PRIVATE bnspellnum::bnspellnum)</code></pre></div><p>Or copy <code>include/bnspellnum/</code> from the release tarball into your include path. No build step is needed.</p><h2 id="more">More</h2><ul>
+<li><a href="reference.html">Reference</a>: options, examples, input rules and spelling shared by every package.</li>
+<li><a href="https://github.com/ediphasLabs/bnspellnum/tree/main/packages/cpp">Source on GitHub</a>, and the <a href="https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md">specification</a> it implements (spec 1.0.0).</li>
+</ul></article>
+</div>
+<footer class="foot"><div class="wrap">
+  <span>bnspellnum · spec 1.0.0 · MIT © Ediphas Labs</span>
+  <span><a href="https://github.com/ediphasLabs/bnspellnum">GitHub</a> · <a href="https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md">Specification</a> · <a href="https://github.com/ediphasLabs/bnspellnum/issues/new?template=spelling.yml">Report a spelling</a></span>
+</div></footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
