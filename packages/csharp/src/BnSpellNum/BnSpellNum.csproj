@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Ediphas.BnSpellNum</RootNamespace>
+    <AssemblyName>Ediphas.BnSpellNum</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <PackageId>BnSpellNum</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Ediphas Labs</Authors>
+    <Description>Spell out numbers in Bangla: words, currency (taka/paisa), ordinals, years and dates. Zero dependencies.</Description>
+    <PackageTags>bangla;bengali;numbers;number-to-words;taka;i18n</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/ediphasLabs/bnspellnum</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ediphasLabs/bnspellnum</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

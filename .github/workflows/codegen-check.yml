@@ -1,0 +1,28 @@
+name: codegen-check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  codegen:
+    name: Generated tables are up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python codegen/generate.py
+      - name: Fail if generated files changed
+        run: |
+          if ! git diff --exit-code; then
+            echo "::error::Generated tables are stale or were edited by hand. Run 'python codegen/generate.py' and commit the result."
+            exit 1
+          fi
+      - run: python codegen/generate.py --check
