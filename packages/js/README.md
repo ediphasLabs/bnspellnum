@@ -2,7 +2,7 @@
 
 Spell out numbers in Bangla: words, taka/paisa, ordinals, years and dates.
 Zero dependencies, ESM + CommonJS + browser build, TypeScript types included.
-Implements the [bnspellnum spec](https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md) `1.0.0-rc.1`,
+Implements the [bnspellnum spec](https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md) `1.0.0`,
 and gives the same output as the Python, PHP, C# and C++ packages.
 
 ```bash

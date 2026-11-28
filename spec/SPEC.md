@@ -1,6 +1,6 @@
 # bnspellnum specification
 
-**Spec version:** see [`VERSION`](VERSION) (currently `1.0.0-rc.1`).
+**Spec version:** see [`VERSION`](VERSION) (currently `1.0.0`).
 
 This document is the single normative description of how bnspellnum turns
 numbers into Bangla words. Every language package is a port of this document.
@@ -11,8 +11,8 @@ A port is conforming when it passes every case in [`vectors/`](vectors/).
 - All text is UTF-8 and Unicode **NFC**. In NFC, `য়` is the two code points
   `U+09AF U+09BC` (the precomposed `U+09DF` is a composition exclusion).
   Ports must emit exactly the bytes in the data files.
-- Changing any output is a breaking change to the spec and bumps the major
-  version once the spec reaches 1.0.0.
+- The spec follows semantic versioning: any change to output is a breaking
+  change and bumps the major version.
 
 ---
 
@@ -219,13 +219,17 @@ Other decisions:
   day 32, because the input is well-formed but outside the valid range.
 - Negative currency raises `OutOfRange` rather than printing a sign.
 
-## 11. Open questions
+## 11. Resolved questions
 
-These need sign-off from a maintainer before the spec is frozen at 1.0.0:
+These were reviewed and signed off by the maintainers on 2026-11-28, when the
+spec was frozen at 1.0.0. Changing any of them changes output, so it needs a
+new major spec version.
 
 1. **ঊন vs উন.** Bangla Academy's dictionary prefers the tatsama prefix ঊন‑
-   (ঊনত্রিশ, ঊনচল্লিশ …), while much everyday print uses উন‑. The tables
-   currently use উন‑ throughout, consistent with উনিশ.
-2. **28 and 88.** আঠাশ vs আটাশ and অষ্টআশি vs আটাশি.
-3. Should a `formal` 0–99 table differ anywhere from the colloquial one? It is
-   currently `null` (identical).
+   (ঊনত্রিশ, ঊনচল্লিশ …), while much everyday print uses উন‑.
+   **Decision:** উন‑ throughout, consistent with উনিশ.
+2. **28 and 88.** **Decision:** আঠাশ (not আটাশ) and অষ্টআশি (not আটাশি).
+3. **Formal 0–99 table.** **Decision:** identical to the colloquial table
+   (`formal: null`). The `formal` style changes only the hundred word (শত).
+
+New spelling questions go to the issue tracker as spelling reports.

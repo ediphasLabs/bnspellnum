@@ -4,7 +4,11 @@ All notable changes to the specification and packages are recorded here.
 Packages follow [Semantic Versioning](https://semver.org/); the spec version is
 in [`spec/VERSION`](spec/VERSION).
 
-## Unreleased — spec 1.0.0-rc.1, packages 0.1.0
+## Unreleased — spec 1.0.0, packages 0.1.0
+
+### Spec
+- Frozen at 1.0.0. Spelling decisions signed off: উন‑ prefix (উনত্রিশ …
+  উননব্বই), আঠাশ, অষ্টআশি, and a formal 0–99 table identical to the colloquial one.
 
 ### Added
 - Specification (`spec/SPEC.md`), word tables (`spec/data`) and 719 shared

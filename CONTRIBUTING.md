@@ -14,15 +14,15 @@ the cases below.
 4. **Keep ports parallel.** Use the same internal helper names
    (`parse_number`, `cardinal`, `increment`, `year_words` …) and the same
    order of operations, so a reviewer can diff one port against another.
-5. **Don't guess spellings.** If you are unsure about a Bangla form, add it to
-   [SPEC § 11 Open questions](spec/SPEC.md#11-open-questions) and say so in the PR.
+5. **Don't guess spellings.** If you are unsure about a Bangla form, open a
+   spelling report with a source instead of changing it in a PR.
 
 ## Reporting a spelling
 
 Open a [spelling report](https://github.com/ediphasLabs/bnspellnum/issues/new?template=spelling.yml)
 with the number, the form you expect, and a source (dictionary, textbook,
-style guide). Spelling changes change output, so they are breaking changes
-once the spec reaches 1.0.0.
+style guide). Spelling changes change output, so they need a new major
+spec version.
 
 ## Adding a test vector
 

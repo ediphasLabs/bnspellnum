@@ -8,7 +8,7 @@
 
 [![conformance](https://github.com/ediphasLabs/bnspellnum/actions/workflows/conformance.yml/badge.svg)](https://github.com/ediphasLabs/bnspellnum/actions/workflows/conformance.yml)
 [![codegen](https://github.com/ediphasLabs/bnspellnum/actions/workflows/codegen-check.yml/badge.svg)](https://github.com/ediphasLabs/bnspellnum/actions/workflows/codegen-check.yml)
-[![spec](https://img.shields.io/badge/spec-1.0.0--rc.1-0b6e4f)](spec/SPEC.md)
+[![spec](https://img.shields.io/badge/spec-1.0.0-0b6e4f)](spec/SPEC.md)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [Python](#python) · [JavaScript / TypeScript](#javascript--typescript) · [PHP](#php) · [C#](#c) · [C++](#c-1) · [Live demo](web/index.html) · [Specification](spec/SPEC.md)
@@ -61,9 +61,9 @@ bnspellnum fixes that:
 | C# (.NET Standard 2.0 / .NET 8) | `dotnet add package BnSpellNum` | `using Ediphas.BnSpellNum;` |
 | C++17, header-only | copy `packages/cpp/include/` or use CMake | `#include <bnspellnum/bnspellnum.hpp>` |
 
-> **Status:** pre-release. The spec is at `1.0.0-rc.1` while the spelling
-> choices in [SPEC § 10](spec/SPEC.md#10-spelling-decisions) get a final
-> review. The first registry release is `0.1.0`.
+> **Status:** the spec is frozen at `1.0.0`, and its spelling choices
+> ([SPEC § 10](spec/SPEC.md#10-spelling-decisions)) are signed off. The first
+> registry release of each package is `0.1.0`.
 
 ## Quick start
 
@@ -279,7 +279,7 @@ version is:
 
 - [x] Cardinals, decimals, negatives, ordinals, years, dates, currency, digit conversion
 - [x] Python, JavaScript/TypeScript, PHP, C#, C++
-- [ ] Spelling sign-off and spec 1.0.0
+- [x] Spelling sign-off and spec 1.0.0
 - [ ] First releases on PyPI, npm, Packagist and NuGet
 - [ ] `parse("এক হাজার দুইশো") → 1200` (v2)
 
