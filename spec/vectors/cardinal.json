@@ -1,0 +1,2299 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "words",
+  "cases": [
+    {
+      "input": 0,
+      "options": {},
+      "expected": "শূন্য"
+    },
+    {
+      "input": 1,
+      "options": {},
+      "expected": "এক"
+    },
+    {
+      "input": 2,
+      "options": {},
+      "expected": "দুই"
+    },
+    {
+      "input": 3,
+      "options": {},
+      "expected": "তিন"
+    },
+    {
+      "input": 4,
+      "options": {},
+      "expected": "চার"
+    },
+    {
+      "input": 5,
+      "options": {},
+      "expected": "পাঁচ"
+    },
+    {
+      "input": 6,
+      "options": {},
+      "expected": "ছয়"
+    },
+    {
+      "input": 7,
+      "options": {},
+      "expected": "সাত"
+    },
+    {
+      "input": 8,
+      "options": {},
+      "expected": "আট"
+    },
+    {
+      "input": 9,
+      "options": {},
+      "expected": "নয়"
+    },
+    {
+      "input": 10,
+      "options": {},
+      "expected": "দশ"
+    },
+    {
+      "input": 11,
+      "options": {},
+      "expected": "এগারো"
+    },
+    {
+      "input": 12,
+      "options": {},
+      "expected": "বারো"
+    },
+    {
+      "input": 13,
+      "options": {},
+      "expected": "তেরো"
+    },
+    {
+      "input": 14,
+      "options": {},
+      "expected": "চৌদ্দ"
+    },
+    {
+      "input": 15,
+      "options": {},
+      "expected": "পনেরো"
+    },
+    {
+      "input": 16,
+      "options": {},
+      "expected": "ষোলো"
+    },
+    {
+      "input": 17,
+      "options": {},
+      "expected": "সতেরো"
+    },
+    {
+      "input": 18,
+      "options": {},
+      "expected": "আঠারো"
+    },
+    {
+      "input": 19,
+      "options": {},
+      "expected": "উনিশ"
+    },
+    {
+      "input": 20,
+      "options": {},
+      "expected": "বিশ"
+    },
+    {
+      "input": 21,
+      "options": {},
+      "expected": "একুশ"
+    },
+    {
+      "input": 22,
+      "options": {},
+      "expected": "বাইশ"
+    },
+    {
+      "input": 23,
+      "options": {},
+      "expected": "তেইশ"
+    },
+    {
+      "input": 24,
+      "options": {},
+      "expected": "চব্বিশ"
+    },
+    {
+      "input": 25,
+      "options": {},
+      "expected": "পঁচিশ"
+    },
+    {
+      "input": 26,
+      "options": {},
+      "expected": "ছাব্বিশ"
+    },
+    {
+      "input": 27,
+      "options": {},
+      "expected": "সাতাশ"
+    },
+    {
+      "input": 28,
+      "options": {},
+      "expected": "আঠাশ"
+    },
+    {
+      "input": 29,
+      "options": {},
+      "expected": "উনত্রিশ"
+    },
+    {
+      "input": 30,
+      "options": {},
+      "expected": "ত্রিশ"
+    },
+    {
+      "input": 31,
+      "options": {},
+      "expected": "একত্রিশ"
+    },
+    {
+      "input": 32,
+      "options": {},
+      "expected": "বত্রিশ"
+    },
+    {
+      "input": 33,
+      "options": {},
+      "expected": "তেত্রিশ"
+    },
+    {
+      "input": 34,
+      "options": {},
+      "expected": "চৌত্রিশ"
+    },
+    {
+      "input": 35,
+      "options": {},
+      "expected": "পঁয়ত্রিশ"
+    },
+    {
+      "input": 36,
+      "options": {},
+      "expected": "ছত্রিশ"
+    },
+    {
+      "input": 37,
+      "options": {},
+      "expected": "সাঁইত্রিশ"
+    },
+    {
+      "input": 38,
+      "options": {},
+      "expected": "আটত্রিশ"
+    },
+    {
+      "input": 39,
+      "options": {},
+      "expected": "উনচল্লিশ"
+    },
+    {
+      "input": 40,
+      "options": {},
+      "expected": "চল্লিশ"
+    },
+    {
+      "input": 41,
+      "options": {},
+      "expected": "একচল্লিশ"
+    },
+    {
+      "input": 42,
+      "options": {},
+      "expected": "বিয়াল্লিশ"
+    },
+    {
+      "input": 43,
+      "options": {},
+      "expected": "তেতাল্লিশ"
+    },
+    {
+      "input": 44,
+      "options": {},
+      "expected": "চুয়াল্লিশ"
+    },
+    {
+      "input": 45,
+      "options": {},
+      "expected": "পঁয়তাল্লিশ"
+    },
+    {
+      "input": 46,
+      "options": {},
+      "expected": "ছেচল্লিশ"
+    },
+    {
+      "input": 47,
+      "options": {},
+      "expected": "সাতচল্লিশ"
+    },
+    {
+      "input": 48,
+      "options": {},
+      "expected": "আটচল্লিশ"
+    },
+    {
+      "input": 49,
+      "options": {},
+      "expected": "উনপঞ্চাশ"
+    },
+    {
+      "input": 50,
+      "options": {},
+      "expected": "পঞ্চাশ"
+    },
+    {
+      "input": 51,
+      "options": {},
+      "expected": "একান্ন"
+    },
+    {
+      "input": 52,
+      "options": {},
+      "expected": "বাহান্ন"
+    },
+    {
+      "input": 53,
+      "options": {},
+      "expected": "তিপ্পান্ন"
+    },
+    {
+      "input": 54,
+      "options": {},
+      "expected": "চুয়ান্ন"
+    },
+    {
+      "input": 55,
+      "options": {},
+      "expected": "পঞ্চান্ন"
+    },
+    {
+      "input": 56,
+      "options": {},
+      "expected": "ছাপ্পান্ন"
+    },
+    {
+      "input": 57,
+      "options": {},
+      "expected": "সাতান্ন"
+    },
+    {
+      "input": 58,
+      "options": {},
+      "expected": "আটান্ন"
+    },
+    {
+      "input": 59,
+      "options": {},
+      "expected": "উনষাট"
+    },
+    {
+      "input": 60,
+      "options": {},
+      "expected": "ষাট"
+    },
+    {
+      "input": 61,
+      "options": {},
+      "expected": "একষট্টি"
+    },
+    {
+      "input": 62,
+      "options": {},
+      "expected": "বাষট্টি"
+    },
+    {
+      "input": 63,
+      "options": {},
+      "expected": "তেষট্টি"
+    },
+    {
+      "input": 64,
+      "options": {},
+      "expected": "চৌষট্টি"
+    },
+    {
+      "input": 65,
+      "options": {},
+      "expected": "পঁয়ষট্টি"
+    },
+    {
+      "input": 66,
+      "options": {},
+      "expected": "ছেষট্টি"
+    },
+    {
+      "input": 67,
+      "options": {},
+      "expected": "সাতষট্টি"
+    },
+    {
+      "input": 68,
+      "options": {},
+      "expected": "আটষট্টি"
+    },
+    {
+      "input": 69,
+      "options": {},
+      "expected": "উনসত্তর"
+    },
+    {
+      "input": 70,
+      "options": {},
+      "expected": "সত্তর"
+    },
+    {
+      "input": 71,
+      "options": {},
+      "expected": "একাত্তর"
+    },
+    {
+      "input": 72,
+      "options": {},
+      "expected": "বাহাত্তর"
+    },
+    {
+      "input": 73,
+      "options": {},
+      "expected": "তিয়াত্তর"
+    },
+    {
+      "input": 74,
+      "options": {},
+      "expected": "চুয়াত্তর"
+    },
+    {
+      "input": 75,
+      "options": {},
+      "expected": "পঁচাত্তর"
+    },
+    {
+      "input": 76,
+      "options": {},
+      "expected": "ছিয়াত্তর"
+    },
+    {
+      "input": 77,
+      "options": {},
+      "expected": "সাতাত্তর"
+    },
+    {
+      "input": 78,
+      "options": {},
+      "expected": "আটাত্তর"
+    },
+    {
+      "input": 79,
+      "options": {},
+      "expected": "উনআশি"
+    },
+    {
+      "input": 80,
+      "options": {},
+      "expected": "আশি"
+    },
+    {
+      "input": 81,
+      "options": {},
+      "expected": "একাশি"
+    },
+    {
+      "input": 82,
+      "options": {},
+      "expected": "বিরাশি"
+    },
+    {
+      "input": 83,
+      "options": {},
+      "expected": "তিরাশি"
+    },
+    {
+      "input": 84,
+      "options": {},
+      "expected": "চুরাশি"
+    },
+    {
+      "input": 85,
+      "options": {},
+      "expected": "পঁচাশি"
+    },
+    {
+      "input": 86,
+      "options": {},
+      "expected": "ছিয়াশি"
+    },
+    {
+      "input": 87,
+      "options": {},
+      "expected": "সাতাশি"
+    },
+    {
+      "input": 88,
+      "options": {},
+      "expected": "অষ্টআশি"
+    },
+    {
+      "input": 89,
+      "options": {},
+      "expected": "উননব্বই"
+    },
+    {
+      "input": 90,
+      "options": {},
+      "expected": "নব্বই"
+    },
+    {
+      "input": 91,
+      "options": {},
+      "expected": "একানব্বই"
+    },
+    {
+      "input": 92,
+      "options": {},
+      "expected": "বিরানব্বই"
+    },
+    {
+      "input": 93,
+      "options": {},
+      "expected": "তিরানব্বই"
+    },
+    {
+      "input": 94,
+      "options": {},
+      "expected": "চুরানব্বই"
+    },
+    {
+      "input": 95,
+      "options": {},
+      "expected": "পঁচানব্বই"
+    },
+    {
+      "input": 96,
+      "options": {},
+      "expected": "ছিয়ানব্বই"
+    },
+    {
+      "input": 97,
+      "options": {},
+      "expected": "সাতানব্বই"
+    },
+    {
+      "input": 98,
+      "options": {},
+      "expected": "আটানব্বই"
+    },
+    {
+      "input": 99,
+      "options": {},
+      "expected": "নিরানব্বই"
+    },
+    {
+      "input": 100,
+      "options": {},
+      "expected": "একশো"
+    },
+    {
+      "input": 200,
+      "options": {},
+      "expected": "দুইশো"
+    },
+    {
+      "input": 300,
+      "options": {},
+      "expected": "তিনশো"
+    },
+    {
+      "input": 400,
+      "options": {},
+      "expected": "চারশো"
+    },
+    {
+      "input": 500,
+      "options": {},
+      "expected": "পাঁচশো"
+    },
+    {
+      "input": 600,
+      "options": {},
+      "expected": "ছয়শো"
+    },
+    {
+      "input": 700,
+      "options": {},
+      "expected": "সাতশো"
+    },
+    {
+      "input": 800,
+      "options": {},
+      "expected": "আটশো"
+    },
+    {
+      "input": 900,
+      "options": {},
+      "expected": "নয়শো"
+    },
+    {
+      "input": 107,
+      "options": {},
+      "expected": "একশো সাত"
+    },
+    {
+      "input": 207,
+      "options": {},
+      "expected": "দুইশো সাত"
+    },
+    {
+      "input": 307,
+      "options": {},
+      "expected": "তিনশো সাত"
+    },
+    {
+      "input": 407,
+      "options": {},
+      "expected": "চারশো সাত"
+    },
+    {
+      "input": 507,
+      "options": {},
+      "expected": "পাঁচশো সাত"
+    },
+    {
+      "input": 607,
+      "options": {},
+      "expected": "ছয়শো সাত"
+    },
+    {
+      "input": 707,
+      "options": {},
+      "expected": "সাতশো সাত"
+    },
+    {
+      "input": 807,
+      "options": {},
+      "expected": "আটশো সাত"
+    },
+    {
+      "input": 907,
+      "options": {},
+      "expected": "নয়শো সাত"
+    },
+    {
+      "input": 1000,
+      "options": {},
+      "expected": "এক হাজার"
+    },
+    {
+      "input": 2000,
+      "options": {},
+      "expected": "দুই হাজার"
+    },
+    {
+      "input": 3000,
+      "options": {},
+      "expected": "তিন হাজার"
+    },
+    {
+      "input": 4000,
+      "options": {},
+      "expected": "চার হাজার"
+    },
+    {
+      "input": 5000,
+      "options": {},
+      "expected": "পাঁচ হাজার"
+    },
+    {
+      "input": 6000,
+      "options": {},
+      "expected": "ছয় হাজার"
+    },
+    {
+      "input": 7000,
+      "options": {},
+      "expected": "সাত হাজার"
+    },
+    {
+      "input": 8000,
+      "options": {},
+      "expected": "আট হাজার"
+    },
+    {
+      "input": 9000,
+      "options": {},
+      "expected": "নয় হাজার"
+    },
+    {
+      "input": 10000,
+      "options": {},
+      "expected": "দশ হাজার"
+    },
+    {
+      "input": 11000,
+      "options": {},
+      "expected": "এগারো হাজার"
+    },
+    {
+      "input": 12000,
+      "options": {},
+      "expected": "বারো হাজার"
+    },
+    {
+      "input": 13000,
+      "options": {},
+      "expected": "তেরো হাজার"
+    },
+    {
+      "input": 14000,
+      "options": {},
+      "expected": "চৌদ্দ হাজার"
+    },
+    {
+      "input": 15000,
+      "options": {},
+      "expected": "পনেরো হাজার"
+    },
+    {
+      "input": 16000,
+      "options": {},
+      "expected": "ষোলো হাজার"
+    },
+    {
+      "input": 17000,
+      "options": {},
+      "expected": "সতেরো হাজার"
+    },
+    {
+      "input": 18000,
+      "options": {},
+      "expected": "আঠারো হাজার"
+    },
+    {
+      "input": 19000,
+      "options": {},
+      "expected": "উনিশ হাজার"
+    },
+    {
+      "input": 20000,
+      "options": {},
+      "expected": "বিশ হাজার"
+    },
+    {
+      "input": 21000,
+      "options": {},
+      "expected": "একুশ হাজার"
+    },
+    {
+      "input": 22000,
+      "options": {},
+      "expected": "বাইশ হাজার"
+    },
+    {
+      "input": 23000,
+      "options": {},
+      "expected": "তেইশ হাজার"
+    },
+    {
+      "input": 24000,
+      "options": {},
+      "expected": "চব্বিশ হাজার"
+    },
+    {
+      "input": 25000,
+      "options": {},
+      "expected": "পঁচিশ হাজার"
+    },
+    {
+      "input": 26000,
+      "options": {},
+      "expected": "ছাব্বিশ হাজার"
+    },
+    {
+      "input": 27000,
+      "options": {},
+      "expected": "সাতাশ হাজার"
+    },
+    {
+      "input": 28000,
+      "options": {},
+      "expected": "আঠাশ হাজার"
+    },
+    {
+      "input": 29000,
+      "options": {},
+      "expected": "উনত্রিশ হাজার"
+    },
+    {
+      "input": 30000,
+      "options": {},
+      "expected": "ত্রিশ হাজার"
+    },
+    {
+      "input": 31000,
+      "options": {},
+      "expected": "একত্রিশ হাজার"
+    },
+    {
+      "input": 32000,
+      "options": {},
+      "expected": "বত্রিশ হাজার"
+    },
+    {
+      "input": 33000,
+      "options": {},
+      "expected": "তেত্রিশ হাজার"
+    },
+    {
+      "input": 34000,
+      "options": {},
+      "expected": "চৌত্রিশ হাজার"
+    },
+    {
+      "input": 35000,
+      "options": {},
+      "expected": "পঁয়ত্রিশ হাজার"
+    },
+    {
+      "input": 36000,
+      "options": {},
+      "expected": "ছত্রিশ হাজার"
+    },
+    {
+      "input": 37000,
+      "options": {},
+      "expected": "সাঁইত্রিশ হাজার"
+    },
+    {
+      "input": 38000,
+      "options": {},
+      "expected": "আটত্রিশ হাজার"
+    },
+    {
+      "input": 39000,
+      "options": {},
+      "expected": "উনচল্লিশ হাজার"
+    },
+    {
+      "input": 40000,
+      "options": {},
+      "expected": "চল্লিশ হাজার"
+    },
+    {
+      "input": 41000,
+      "options": {},
+      "expected": "একচল্লিশ হাজার"
+    },
+    {
+      "input": 42000,
+      "options": {},
+      "expected": "বিয়াল্লিশ হাজার"
+    },
+    {
+      "input": 43000,
+      "options": {},
+      "expected": "তেতাল্লিশ হাজার"
+    },
+    {
+      "input": 44000,
+      "options": {},
+      "expected": "চুয়াল্লিশ হাজার"
+    },
+    {
+      "input": 45000,
+      "options": {},
+      "expected": "পঁয়তাল্লিশ হাজার"
+    },
+    {
+      "input": 46000,
+      "options": {},
+      "expected": "ছেচল্লিশ হাজার"
+    },
+    {
+      "input": 47000,
+      "options": {},
+      "expected": "সাতচল্লিশ হাজার"
+    },
+    {
+      "input": 48000,
+      "options": {},
+      "expected": "আটচল্লিশ হাজার"
+    },
+    {
+      "input": 49000,
+      "options": {},
+      "expected": "উনপঞ্চাশ হাজার"
+    },
+    {
+      "input": 50000,
+      "options": {},
+      "expected": "পঞ্চাশ হাজার"
+    },
+    {
+      "input": 51000,
+      "options": {},
+      "expected": "একান্ন হাজার"
+    },
+    {
+      "input": 52000,
+      "options": {},
+      "expected": "বাহান্ন হাজার"
+    },
+    {
+      "input": 53000,
+      "options": {},
+      "expected": "তিপ্পান্ন হাজার"
+    },
+    {
+      "input": 54000,
+      "options": {},
+      "expected": "চুয়ান্ন হাজার"
+    },
+    {
+      "input": 55000,
+      "options": {},
+      "expected": "পঞ্চান্ন হাজার"
+    },
+    {
+      "input": 56000,
+      "options": {},
+      "expected": "ছাপ্পান্ন হাজার"
+    },
+    {
+      "input": 57000,
+      "options": {},
+      "expected": "সাতান্ন হাজার"
+    },
+    {
+      "input": 58000,
+      "options": {},
+      "expected": "আটান্ন হাজার"
+    },
+    {
+      "input": 59000,
+      "options": {},
+      "expected": "উনষাট হাজার"
+    },
+    {
+      "input": 60000,
+      "options": {},
+      "expected": "ষাট হাজার"
+    },
+    {
+      "input": 61000,
+      "options": {},
+      "expected": "একষট্টি হাজার"
+    },
+    {
+      "input": 62000,
+      "options": {},
+      "expected": "বাষট্টি হাজার"
+    },
+    {
+      "input": 63000,
+      "options": {},
+      "expected": "তেষট্টি হাজার"
+    },
+    {
+      "input": 64000,
+      "options": {},
+      "expected": "চৌষট্টি হাজার"
+    },
+    {
+      "input": 65000,
+      "options": {},
+      "expected": "পঁয়ষট্টি হাজার"
+    },
+    {
+      "input": 66000,
+      "options": {},
+      "expected": "ছেষট্টি হাজার"
+    },
+    {
+      "input": 67000,
+      "options": {},
+      "expected": "সাতষট্টি হাজার"
+    },
+    {
+      "input": 68000,
+      "options": {},
+      "expected": "আটষট্টি হাজার"
+    },
+    {
+      "input": 69000,
+      "options": {},
+      "expected": "উনসত্তর হাজার"
+    },
+    {
+      "input": 70000,
+      "options": {},
+      "expected": "সত্তর হাজার"
+    },
+    {
+      "input": 71000,
+      "options": {},
+      "expected": "একাত্তর হাজার"
+    },
+    {
+      "input": 72000,
+      "options": {},
+      "expected": "বাহাত্তর হাজার"
+    },
+    {
+      "input": 73000,
+      "options": {},
+      "expected": "তিয়াত্তর হাজার"
+    },
+    {
+      "input": 74000,
+      "options": {},
+      "expected": "চুয়াত্তর হাজার"
+    },
+    {
+      "input": 75000,
+      "options": {},
+      "expected": "পঁচাত্তর হাজার"
+    },
+    {
+      "input": 76000,
+      "options": {},
+      "expected": "ছিয়াত্তর হাজার"
+    },
+    {
+      "input": 77000,
+      "options": {},
+      "expected": "সাতাত্তর হাজার"
+    },
+    {
+      "input": 78000,
+      "options": {},
+      "expected": "আটাত্তর হাজার"
+    },
+    {
+      "input": 79000,
+      "options": {},
+      "expected": "উনআশি হাজার"
+    },
+    {
+      "input": 80000,
+      "options": {},
+      "expected": "আশি হাজার"
+    },
+    {
+      "input": 81000,
+      "options": {},
+      "expected": "একাশি হাজার"
+    },
+    {
+      "input": 82000,
+      "options": {},
+      "expected": "বিরাশি হাজার"
+    },
+    {
+      "input": 83000,
+      "options": {},
+      "expected": "তিরাশি হাজার"
+    },
+    {
+      "input": 84000,
+      "options": {},
+      "expected": "চুরাশি হাজার"
+    },
+    {
+      "input": 85000,
+      "options": {},
+      "expected": "পঁচাশি হাজার"
+    },
+    {
+      "input": 86000,
+      "options": {},
+      "expected": "ছিয়াশি হাজার"
+    },
+    {
+      "input": 87000,
+      "options": {},
+      "expected": "সাতাশি হাজার"
+    },
+    {
+      "input": 88000,
+      "options": {},
+      "expected": "অষ্টআশি হাজার"
+    },
+    {
+      "input": 89000,
+      "options": {},
+      "expected": "উননব্বই হাজার"
+    },
+    {
+      "input": 90000,
+      "options": {},
+      "expected": "নব্বই হাজার"
+    },
+    {
+      "input": 91000,
+      "options": {},
+      "expected": "একানব্বই হাজার"
+    },
+    {
+      "input": 92000,
+      "options": {},
+      "expected": "বিরানব্বই হাজার"
+    },
+    {
+      "input": 93000,
+      "options": {},
+      "expected": "তিরানব্বই হাজার"
+    },
+    {
+      "input": 94000,
+      "options": {},
+      "expected": "চুরানব্বই হাজার"
+    },
+    {
+      "input": 95000,
+      "options": {},
+      "expected": "পঁচানব্বই হাজার"
+    },
+    {
+      "input": 96000,
+      "options": {},
+      "expected": "ছিয়ানব্বই হাজার"
+    },
+    {
+      "input": 97000,
+      "options": {},
+      "expected": "সাতানব্বই হাজার"
+    },
+    {
+      "input": 98000,
+      "options": {},
+      "expected": "আটানব্বই হাজার"
+    },
+    {
+      "input": 99000,
+      "options": {},
+      "expected": "নিরানব্বই হাজার"
+    },
+    {
+      "input": 100000,
+      "options": {},
+      "expected": "এক লাখ"
+    },
+    {
+      "input": 200000,
+      "options": {},
+      "expected": "দুই লাখ"
+    },
+    {
+      "input": 300000,
+      "options": {},
+      "expected": "তিন লাখ"
+    },
+    {
+      "input": 400000,
+      "options": {},
+      "expected": "চার লাখ"
+    },
+    {
+      "input": 500000,
+      "options": {},
+      "expected": "পাঁচ লাখ"
+    },
+    {
+      "input": 600000,
+      "options": {},
+      "expected": "ছয় লাখ"
+    },
+    {
+      "input": 700000,
+      "options": {},
+      "expected": "সাত লাখ"
+    },
+    {
+      "input": 800000,
+      "options": {},
+      "expected": "আট লাখ"
+    },
+    {
+      "input": 900000,
+      "options": {},
+      "expected": "নয় লাখ"
+    },
+    {
+      "input": 1000000,
+      "options": {},
+      "expected": "দশ লাখ"
+    },
+    {
+      "input": 1100000,
+      "options": {},
+      "expected": "এগারো লাখ"
+    },
+    {
+      "input": 1200000,
+      "options": {},
+      "expected": "বারো লাখ"
+    },
+    {
+      "input": 1300000,
+      "options": {},
+      "expected": "তেরো লাখ"
+    },
+    {
+      "input": 1400000,
+      "options": {},
+      "expected": "চৌদ্দ লাখ"
+    },
+    {
+      "input": 1500000,
+      "options": {},
+      "expected": "পনেরো লাখ"
+    },
+    {
+      "input": 1600000,
+      "options": {},
+      "expected": "ষোলো লাখ"
+    },
+    {
+      "input": 1700000,
+      "options": {},
+      "expected": "সতেরো লাখ"
+    },
+    {
+      "input": 1800000,
+      "options": {},
+      "expected": "আঠারো লাখ"
+    },
+    {
+      "input": 1900000,
+      "options": {},
+      "expected": "উনিশ লাখ"
+    },
+    {
+      "input": 2000000,
+      "options": {},
+      "expected": "বিশ লাখ"
+    },
+    {
+      "input": 2100000,
+      "options": {},
+      "expected": "একুশ লাখ"
+    },
+    {
+      "input": 2200000,
+      "options": {},
+      "expected": "বাইশ লাখ"
+    },
+    {
+      "input": 2300000,
+      "options": {},
+      "expected": "তেইশ লাখ"
+    },
+    {
+      "input": 2400000,
+      "options": {},
+      "expected": "চব্বিশ লাখ"
+    },
+    {
+      "input": 2500000,
+      "options": {},
+      "expected": "পঁচিশ লাখ"
+    },
+    {
+      "input": 2600000,
+      "options": {},
+      "expected": "ছাব্বিশ লাখ"
+    },
+    {
+      "input": 2700000,
+      "options": {},
+      "expected": "সাতাশ লাখ"
+    },
+    {
+      "input": 2800000,
+      "options": {},
+      "expected": "আঠাশ লাখ"
+    },
+    {
+      "input": 2900000,
+      "options": {},
+      "expected": "উনত্রিশ লাখ"
+    },
+    {
+      "input": 3000000,
+      "options": {},
+      "expected": "ত্রিশ লাখ"
+    },
+    {
+      "input": 3100000,
+      "options": {},
+      "expected": "একত্রিশ লাখ"
+    },
+    {
+      "input": 3200000,
+      "options": {},
+      "expected": "বত্রিশ লাখ"
+    },
+    {
+      "input": 3300000,
+      "options": {},
+      "expected": "তেত্রিশ লাখ"
+    },
+    {
+      "input": 3400000,
+      "options": {},
+      "expected": "চৌত্রিশ লাখ"
+    },
+    {
+      "input": 3500000,
+      "options": {},
+      "expected": "পঁয়ত্রিশ লাখ"
+    },
+    {
+      "input": 3600000,
+      "options": {},
+      "expected": "ছত্রিশ লাখ"
+    },
+    {
+      "input": 3700000,
+      "options": {},
+      "expected": "সাঁইত্রিশ লাখ"
+    },
+    {
+      "input": 3800000,
+      "options": {},
+      "expected": "আটত্রিশ লাখ"
+    },
+    {
+      "input": 3900000,
+      "options": {},
+      "expected": "উনচল্লিশ লাখ"
+    },
+    {
+      "input": 4000000,
+      "options": {},
+      "expected": "চল্লিশ লাখ"
+    },
+    {
+      "input": 4100000,
+      "options": {},
+      "expected": "একচল্লিশ লাখ"
+    },
+    {
+      "input": 4200000,
+      "options": {},
+      "expected": "বিয়াল্লিশ লাখ"
+    },
+    {
+      "input": 4300000,
+      "options": {},
+      "expected": "তেতাল্লিশ লাখ"
+    },
+    {
+      "input": 4400000,
+      "options": {},
+      "expected": "চুয়াল্লিশ লাখ"
+    },
+    {
+      "input": 4500000,
+      "options": {},
+      "expected": "পঁয়তাল্লিশ লাখ"
+    },
+    {
+      "input": 4600000,
+      "options": {},
+      "expected": "ছেচল্লিশ লাখ"
+    },
+    {
+      "input": 4700000,
+      "options": {},
+      "expected": "সাতচল্লিশ লাখ"
+    },
+    {
+      "input": 4800000,
+      "options": {},
+      "expected": "আটচল্লিশ লাখ"
+    },
+    {
+      "input": 4900000,
+      "options": {},
+      "expected": "উনপঞ্চাশ লাখ"
+    },
+    {
+      "input": 5000000,
+      "options": {},
+      "expected": "পঞ্চাশ লাখ"
+    },
+    {
+      "input": 5100000,
+      "options": {},
+      "expected": "একান্ন লাখ"
+    },
+    {
+      "input": 5200000,
+      "options": {},
+      "expected": "বাহান্ন লাখ"
+    },
+    {
+      "input": 5300000,
+      "options": {},
+      "expected": "তিপ্পান্ন লাখ"
+    },
+    {
+      "input": 5400000,
+      "options": {},
+      "expected": "চুয়ান্ন লাখ"
+    },
+    {
+      "input": 5500000,
+      "options": {},
+      "expected": "পঞ্চান্ন লাখ"
+    },
+    {
+      "input": 5600000,
+      "options": {},
+      "expected": "ছাপ্পান্ন লাখ"
+    },
+    {
+      "input": 5700000,
+      "options": {},
+      "expected": "সাতান্ন লাখ"
+    },
+    {
+      "input": 5800000,
+      "options": {},
+      "expected": "আটান্ন লাখ"
+    },
+    {
+      "input": 5900000,
+      "options": {},
+      "expected": "উনষাট লাখ"
+    },
+    {
+      "input": 6000000,
+      "options": {},
+      "expected": "ষাট লাখ"
+    },
+    {
+      "input": 6100000,
+      "options": {},
+      "expected": "একষট্টি লাখ"
+    },
+    {
+      "input": 6200000,
+      "options": {},
+      "expected": "বাষট্টি লাখ"
+    },
+    {
+      "input": 6300000,
+      "options": {},
+      "expected": "তেষট্টি লাখ"
+    },
+    {
+      "input": 6400000,
+      "options": {},
+      "expected": "চৌষট্টি লাখ"
+    },
+    {
+      "input": 6500000,
+      "options": {},
+      "expected": "পঁয়ষট্টি লাখ"
+    },
+    {
+      "input": 6600000,
+      "options": {},
+      "expected": "ছেষট্টি লাখ"
+    },
+    {
+      "input": 6700000,
+      "options": {},
+      "expected": "সাতষট্টি লাখ"
+    },
+    {
+      "input": 6800000,
+      "options": {},
+      "expected": "আটষট্টি লাখ"
+    },
+    {
+      "input": 6900000,
+      "options": {},
+      "expected": "উনসত্তর লাখ"
+    },
+    {
+      "input": 7000000,
+      "options": {},
+      "expected": "সত্তর লাখ"
+    },
+    {
+      "input": 7100000,
+      "options": {},
+      "expected": "একাত্তর লাখ"
+    },
+    {
+      "input": 7200000,
+      "options": {},
+      "expected": "বাহাত্তর লাখ"
+    },
+    {
+      "input": 7300000,
+      "options": {},
+      "expected": "তিয়াত্তর লাখ"
+    },
+    {
+      "input": 7400000,
+      "options": {},
+      "expected": "চুয়াত্তর লাখ"
+    },
+    {
+      "input": 7500000,
+      "options": {},
+      "expected": "পঁচাত্তর লাখ"
+    },
+    {
+      "input": 7600000,
+      "options": {},
+      "expected": "ছিয়াত্তর লাখ"
+    },
+    {
+      "input": 7700000,
+      "options": {},
+      "expected": "সাতাত্তর লাখ"
+    },
+    {
+      "input": 7800000,
+      "options": {},
+      "expected": "আটাত্তর লাখ"
+    },
+    {
+      "input": 7900000,
+      "options": {},
+      "expected": "উনআশি লাখ"
+    },
+    {
+      "input": 8000000,
+      "options": {},
+      "expected": "আশি লাখ"
+    },
+    {
+      "input": 8100000,
+      "options": {},
+      "expected": "একাশি লাখ"
+    },
+    {
+      "input": 8200000,
+      "options": {},
+      "expected": "বিরাশি লাখ"
+    },
+    {
+      "input": 8300000,
+      "options": {},
+      "expected": "তিরাশি লাখ"
+    },
+    {
+      "input": 8400000,
+      "options": {},
+      "expected": "চুরাশি লাখ"
+    },
+    {
+      "input": 8500000,
+      "options": {},
+      "expected": "পঁচাশি লাখ"
+    },
+    {
+      "input": 8600000,
+      "options": {},
+      "expected": "ছিয়াশি লাখ"
+    },
+    {
+      "input": 8700000,
+      "options": {},
+      "expected": "সাতাশি লাখ"
+    },
+    {
+      "input": 8800000,
+      "options": {},
+      "expected": "অষ্টআশি লাখ"
+    },
+    {
+      "input": 8900000,
+      "options": {},
+      "expected": "উননব্বই লাখ"
+    },
+    {
+      "input": 9000000,
+      "options": {},
+      "expected": "নব্বই লাখ"
+    },
+    {
+      "input": 9100000,
+      "options": {},
+      "expected": "একানব্বই লাখ"
+    },
+    {
+      "input": 9200000,
+      "options": {},
+      "expected": "বিরানব্বই লাখ"
+    },
+    {
+      "input": 9300000,
+      "options": {},
+      "expected": "তিরানব্বই লাখ"
+    },
+    {
+      "input": 9400000,
+      "options": {},
+      "expected": "চুরানব্বই লাখ"
+    },
+    {
+      "input": 9500000,
+      "options": {},
+      "expected": "পঁচানব্বই লাখ"
+    },
+    {
+      "input": 9600000,
+      "options": {},
+      "expected": "ছিয়ানব্বই লাখ"
+    },
+    {
+      "input": 9700000,
+      "options": {},
+      "expected": "সাতানব্বই লাখ"
+    },
+    {
+      "input": 9800000,
+      "options": {},
+      "expected": "আটানব্বই লাখ"
+    },
+    {
+      "input": 9900000,
+      "options": {},
+      "expected": "নিরানব্বই লাখ"
+    },
+    {
+      "input": 10000000,
+      "options": {},
+      "expected": "এক কোটি"
+    },
+    {
+      "input": 80000000,
+      "options": {},
+      "expected": "আট কোটি"
+    },
+    {
+      "input": 150000000,
+      "options": {},
+      "expected": "পনেরো কোটি"
+    },
+    {
+      "input": 220000000,
+      "options": {},
+      "expected": "বাইশ কোটি"
+    },
+    {
+      "input": 290000000,
+      "options": {},
+      "expected": "উনত্রিশ কোটি"
+    },
+    {
+      "input": 360000000,
+      "options": {},
+      "expected": "ছত্রিশ কোটি"
+    },
+    {
+      "input": 430000000,
+      "options": {},
+      "expected": "তেতাল্লিশ কোটি"
+    },
+    {
+      "input": 500000000,
+      "options": {},
+      "expected": "পঞ্চাশ কোটি"
+    },
+    {
+      "input": 570000000,
+      "options": {},
+      "expected": "সাতান্ন কোটি"
+    },
+    {
+      "input": 640000000,
+      "options": {},
+      "expected": "চৌষট্টি কোটি"
+    },
+    {
+      "input": 710000000,
+      "options": {},
+      "expected": "একাত্তর কোটি"
+    },
+    {
+      "input": 780000000,
+      "options": {},
+      "expected": "আটাত্তর কোটি"
+    },
+    {
+      "input": 850000000,
+      "options": {},
+      "expected": "পঁচাশি কোটি"
+    },
+    {
+      "input": 920000000,
+      "options": {},
+      "expected": "বিরানব্বই কোটি"
+    },
+    {
+      "input": 990000000,
+      "options": {},
+      "expected": "নিরানব্বই কোটি"
+    },
+    {
+      "input": 100,
+      "options": {},
+      "expected": "একশো"
+    },
+    {
+      "input": 101,
+      "options": {},
+      "expected": "একশো এক"
+    },
+    {
+      "input": 110,
+      "options": {},
+      "expected": "একশো দশ"
+    },
+    {
+      "input": 111,
+      "options": {},
+      "expected": "একশো এগারো"
+    },
+    {
+      "input": 199,
+      "options": {},
+      "expected": "একশো নিরানব্বই"
+    },
+    {
+      "input": 200,
+      "options": {},
+      "expected": "দুইশো"
+    },
+    {
+      "input": 250,
+      "options": {},
+      "expected": "দুইশো পঞ্চাশ"
+    },
+    {
+      "input": 305,
+      "options": {},
+      "expected": "তিনশো পাঁচ"
+    },
+    {
+      "input": 999,
+      "options": {},
+      "expected": "নয়শো নিরানব্বই"
+    },
+    {
+      "input": 1000,
+      "options": {},
+      "expected": "এক হাজার"
+    },
+    {
+      "input": 1001,
+      "options": {},
+      "expected": "এক হাজার এক"
+    },
+    {
+      "input": 1010,
+      "options": {},
+      "expected": "এক হাজার দশ"
+    },
+    {
+      "input": 1100,
+      "options": {},
+      "expected": "এক হাজার একশো"
+    },
+    {
+      "input": 1250,
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ"
+    },
+    {
+      "input": 1971,
+      "options": {},
+      "expected": "এক হাজার নয়শো একাত্তর"
+    },
+    {
+      "input": 2026,
+      "options": {},
+      "expected": "দুই হাজার ছাব্বিশ"
+    },
+    {
+      "input": 9999,
+      "options": {},
+      "expected": "নয় হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": 10000,
+      "options": {},
+      "expected": "দশ হাজার"
+    },
+    {
+      "input": 10001,
+      "options": {},
+      "expected": "দশ হাজার এক"
+    },
+    {
+      "input": 12345,
+      "options": {},
+      "expected": "বারো হাজার তিনশো পঁয়তাল্লিশ"
+    },
+    {
+      "input": 21000,
+      "options": {},
+      "expected": "একুশ হাজার"
+    },
+    {
+      "input": 50500,
+      "options": {},
+      "expected": "পঞ্চাশ হাজার পাঁচশো"
+    },
+    {
+      "input": 99999,
+      "options": {},
+      "expected": "নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": 100000,
+      "options": {},
+      "expected": "এক লাখ"
+    },
+    {
+      "input": 100001,
+      "options": {},
+      "expected": "এক লাখ এক"
+    },
+    {
+      "input": 100100,
+      "options": {},
+      "expected": "এক লাখ একশো"
+    },
+    {
+      "input": 101000,
+      "options": {},
+      "expected": "এক লাখ এক হাজার"
+    },
+    {
+      "input": 110000,
+      "options": {},
+      "expected": "এক লাখ দশ হাজার"
+    },
+    {
+      "input": 123456,
+      "options": {},
+      "expected": "এক লাখ তেইশ হাজার চারশো ছাপ্পান্ন"
+    },
+    {
+      "input": 500000,
+      "options": {},
+      "expected": "পাঁচ লাখ"
+    },
+    {
+      "input": 1250000,
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": 1234567,
+      "options": {},
+      "expected": "বারো লাখ চৌত্রিশ হাজার পাঁচশো সাতষট্টি"
+    },
+    {
+      "input": 2500000,
+      "options": {},
+      "expected": "পঁচিশ লাখ"
+    },
+    {
+      "input": 9999999,
+      "options": {},
+      "expected": "নিরানব্বই লাখ নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": 10000000,
+      "options": {},
+      "expected": "এক কোটি"
+    },
+    {
+      "input": 10000001,
+      "options": {},
+      "expected": "এক কোটি এক"
+    },
+    {
+      "input": 10000100,
+      "options": {},
+      "expected": "এক কোটি একশো"
+    },
+    {
+      "input": 10100000,
+      "options": {},
+      "expected": "এক কোটি এক লাখ"
+    },
+    {
+      "input": 12345678,
+      "options": {},
+      "expected": "এক কোটি তেইশ লাখ পঁয়তাল্লিশ হাজার ছয়শো আটাত্তর"
+    },
+    {
+      "input": 15000000,
+      "options": {},
+      "expected": "এক কোটি পঞ্চাশ লাখ"
+    },
+    {
+      "input": 99999999,
+      "options": {},
+      "expected": "নয় কোটি নিরানব্বই লাখ নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": 100000000,
+      "options": {},
+      "expected": "দশ কোটি"
+    },
+    {
+      "input": 123456789,
+      "options": {},
+      "expected": "বারো কোটি চৌত্রিশ লাখ ছাপ্পান্ন হাজার সাতশো উননব্বই"
+    },
+    {
+      "input": 999999999,
+      "options": {},
+      "expected": "নিরানব্বই কোটি নিরানব্বই লাখ নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": 1000000000,
+      "options": {},
+      "expected": "একশো কোটি"
+    },
+    {
+      "input": 1000000001,
+      "options": {},
+      "expected": "একশো কোটি এক"
+    },
+    {
+      "input": 2147483647,
+      "options": {},
+      "expected": "দুইশো চৌদ্দ কোটি চুয়াত্তর লাখ তিরাশি হাজার ছয়শো সাতচল্লিশ"
+    },
+    {
+      "input": 10000000000,
+      "options": {},
+      "expected": "এক হাজার কোটি"
+    },
+    {
+      "input": 100000000000,
+      "options": {},
+      "expected": "দশ হাজার কোটি"
+    },
+    {
+      "input": 1000000000000,
+      "options": {},
+      "expected": "এক লাখ কোটি"
+    },
+    {
+      "input": 10000000000000,
+      "options": {},
+      "expected": "দশ লাখ কোটি"
+    },
+    {
+      "input": 100000000000000,
+      "options": {},
+      "expected": "এক কোটি কোটি"
+    },
+    {
+      "input": 1500000000000000,
+      "options": {},
+      "expected": "পনেরো কোটি কোটি"
+    },
+    {
+      "input": 9007199254740991,
+      "options": {},
+      "expected": "নব্বই কোটি সাত লাখ উনিশ হাজার নয়শো পঁচিশ কোটি সাতচল্লিশ লাখ চল্লিশ হাজার নয়শো একানব্বই"
+    },
+    {
+      "input": "1000",
+      "options": {},
+      "expected": "এক হাজার"
+    },
+    {
+      "input": "1001",
+      "options": {},
+      "expected": "এক হাজার এক"
+    },
+    {
+      "input": "1010",
+      "options": {},
+      "expected": "এক হাজার দশ"
+    },
+    {
+      "input": "1100",
+      "options": {},
+      "expected": "এক হাজার একশো"
+    },
+    {
+      "input": "1250",
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ"
+    },
+    {
+      "input": "1971",
+      "options": {},
+      "expected": "এক হাজার নয়শো একাত্তর"
+    },
+    {
+      "input": "2026",
+      "options": {},
+      "expected": "দুই হাজার ছাব্বিশ"
+    },
+    {
+      "input": "9999",
+      "options": {},
+      "expected": "নয় হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": "10000",
+      "options": {},
+      "expected": "দশ হাজার"
+    },
+    {
+      "input": "10001",
+      "options": {},
+      "expected": "দশ হাজার এক"
+    },
+    {
+      "input": "12345",
+      "options": {},
+      "expected": "বারো হাজার তিনশো পঁয়তাল্লিশ"
+    },
+    {
+      "input": "21000",
+      "options": {},
+      "expected": "একুশ হাজার"
+    },
+    {
+      "input": "50500",
+      "options": {},
+      "expected": "পঞ্চাশ হাজার পাঁচশো"
+    },
+    {
+      "input": "99999",
+      "options": {},
+      "expected": "নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": "100000",
+      "options": {},
+      "expected": "এক লাখ"
+    },
+    {
+      "input": "100001",
+      "options": {},
+      "expected": "এক লাখ এক"
+    },
+    {
+      "input": "100100",
+      "options": {},
+      "expected": "এক লাখ একশো"
+    },
+    {
+      "input": "101000",
+      "options": {},
+      "expected": "এক লাখ এক হাজার"
+    },
+    {
+      "input": "110000",
+      "options": {},
+      "expected": "এক লাখ দশ হাজার"
+    },
+    {
+      "input": "123456",
+      "options": {},
+      "expected": "এক লাখ তেইশ হাজার চারশো ছাপ্পান্ন"
+    },
+    {
+      "input": "500000",
+      "options": {},
+      "expected": "পাঁচ লাখ"
+    },
+    {
+      "input": "1250000",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "1234567",
+      "options": {},
+      "expected": "বারো লাখ চৌত্রিশ হাজার পাঁচশো সাতষট্টি"
+    },
+    {
+      "input": "2500000",
+      "options": {},
+      "expected": "পঁচিশ লাখ"
+    },
+    {
+      "input": "9999999",
+      "options": {},
+      "expected": "নিরানব্বই লাখ নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": "10000000",
+      "options": {},
+      "expected": "এক কোটি"
+    },
+    {
+      "input": "10000001",
+      "options": {},
+      "expected": "এক কোটি এক"
+    },
+    {
+      "input": "10000100",
+      "options": {},
+      "expected": "এক কোটি একশো"
+    },
+    {
+      "input": "10100000",
+      "options": {},
+      "expected": "এক কোটি এক লাখ"
+    },
+    {
+      "input": "12345678",
+      "options": {},
+      "expected": "এক কোটি তেইশ লাখ পঁয়তাল্লিশ হাজার ছয়শো আটাত্তর"
+    },
+    {
+      "input": "15000000",
+      "options": {},
+      "expected": "এক কোটি পঞ্চাশ লাখ"
+    },
+    {
+      "input": "99999999",
+      "options": {},
+      "expected": "নয় কোটি নিরানব্বই লাখ নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": "100000000",
+      "options": {},
+      "expected": "দশ কোটি"
+    },
+    {
+      "input": "123456789",
+      "options": {},
+      "expected": "বারো কোটি চৌত্রিশ লাখ ছাপ্পান্ন হাজার সাতশো উননব্বই"
+    },
+    {
+      "input": "999999999",
+      "options": {},
+      "expected": "নিরানব্বই কোটি নিরানব্বই লাখ নিরানব্বই হাজার নয়শো নিরানব্বই"
+    },
+    {
+      "input": "1000000000",
+      "options": {},
+      "expected": "একশো কোটি"
+    },
+    {
+      "input": "1000000001",
+      "options": {},
+      "expected": "একশো কোটি এক"
+    },
+    {
+      "input": "2147483647",
+      "options": {},
+      "expected": "দুইশো চৌদ্দ কোটি চুয়াত্তর লাখ তিরাশি হাজার ছয়শো সাতচল্লিশ"
+    },
+    {
+      "input": "10000000000",
+      "options": {},
+      "expected": "এক হাজার কোটি"
+    },
+    {
+      "input": "100000000000",
+      "options": {},
+      "expected": "দশ হাজার কোটি"
+    },
+    {
+      "input": "1000000000000",
+      "options": {},
+      "expected": "এক লাখ কোটি"
+    },
+    {
+      "input": "10000000000000",
+      "options": {},
+      "expected": "দশ লাখ কোটি"
+    },
+    {
+      "input": "100000000000000",
+      "options": {},
+      "expected": "এক কোটি কোটি"
+    },
+    {
+      "input": "1500000000000000",
+      "options": {},
+      "expected": "পনেরো কোটি কোটি"
+    },
+    {
+      "input": "9007199254740991",
+      "options": {},
+      "expected": "নব্বই কোটি সাত লাখ উনিশ হাজার নয়শো পঁচিশ কোটি সাতচল্লিশ লাখ চল্লিশ হাজার নয়শো একানব্বই"
+    },
+    {
+      "input": "1000000000000000000",
+      "options": {},
+      "expected": "দশ হাজার কোটি কোটি"
+    },
+    {
+      "input": "9223372036854775807",
+      "options": {},
+      "expected": "বিরানব্বই হাজার দুইশো তেত্রিশ কোটি বাহাত্তর লাখ তিন হাজার ছয়শো পঁচাশি কোটি সাতচল্লিশ লাখ পঁচাত্তর হাজার আটশো সাত"
+    },
+    {
+      "input": "18446744073709551616",
+      "options": {},
+      "expected": "এক লাখ চুরাশি হাজার চারশো সাতষট্টি কোটি চুয়াল্লিশ লাখ সাত হাজার তিনশো সত্তর কোটি পঁচানব্বই লাখ একান্ন হাজার ছয়শো ষোলো"
+    },
+    {
+      "input": "100000000000000000000000",
+      "options": {},
+      "expected": "একশো কোটি কোটি কোটি"
+    },
+    {
+      "input": "1000000000000000000000",
+      "options": {},
+      "expected": "এক কোটি কোটি কোটি"
+    },
+    {
+      "input": "10000000000000000000000000000",
+      "options": {},
+      "expected": "এক কোটি কোটি কোটি কোটি"
+    },
+    {
+      "input": "  1250000 ",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "12,50,000",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "1,250,000",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "১২৫০০০০",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "১২,৫০,০০০",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "0007",
+      "options": {},
+      "expected": "সাত"
+    },
+    {
+      "input": "000",
+      "options": {},
+      "expected": "শূন্য"
+    },
+    {
+      "input": "\t42\n",
+      "options": {},
+      "expected": "বিয়াল্লিশ"
+    },
+    {
+      "input": "২০২৬",
+      "options": {},
+      "expected": "দুই হাজার ছাব্বিশ"
+    },
+    {
+      "input": "1২3",
+      "options": {},
+      "expected": "একশো তেইশ"
+    },
+    {
+      "input": 100,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "একশত"
+    },
+    {
+      "input": 200,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "দুইশত"
+    },
+    {
+      "input": 101,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "একশত এক"
+    },
+    {
+      "input": 1250,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "এক হাজার দুইশত পঞ্চাশ"
+    },
+    {
+      "input": 1000000000,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "একশত কোটি"
+    },
+    {
+      "input": 55,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "পঞ্চান্ন"
+    },
+    {
+      "input": 0,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "শূন্য"
+    },
+    {
+      "input": 999999999,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "নিরানব্বই কোটি নিরানব্বই লাখ নিরানব্বই হাজার নয়শত নিরানব্বই"
+    },
+    {
+      "input": 1250,
+      "options": {
+        "style": "colloquial"
+      },
+      "expected": "এক হাজার দুইশো পঞ্চাশ"
+    }
+  ]
+}

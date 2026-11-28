@@ -1,0 +1,459 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "words",
+  "cases": [
+    {
+      "function": "words",
+      "input": "",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": " ",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "abc",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "12a",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1.2.3",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": ".5",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "5.",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "+5",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1e3",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1,,000",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": ",100",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "100,",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1,000,",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "--5",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "- 5",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1 000",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "১২a",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "0x10",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1.",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "١٢٣",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1,000.5,0",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "1.5e2",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "NaN",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": "Infinity",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": 5,
+      "options": {
+        "style": "fancy"
+      },
+      "error": "InvalidInput"
+    },
+    {
+      "function": "words",
+      "input": -5,
+      "options": {
+        "negative_style": "loud"
+      },
+      "error": "InvalidInput"
+    },
+    {
+      "function": "ordinal",
+      "input": 0,
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "ordinal",
+      "input": -1,
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "ordinal",
+      "input": "-10",
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "ordinal",
+      "input": "1.5",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "ordinal",
+      "input": "5.0",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "ordinal",
+      "input": "x",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "ordinal",
+      "input": "0",
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "year",
+      "input": -1,
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "year",
+      "input": "-1971",
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "year",
+      "input": "1971.5",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "year",
+      "input": "abc",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "year",
+      "input": 1971,
+      "options": {
+        "mode": "roman"
+      },
+      "error": "InvalidInput"
+    },
+    {
+      "function": "date",
+      "input": [
+        32,
+        1
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        0,
+        1
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        1,
+        0
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        1,
+        13
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        30,
+        2
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        31,
+        4
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        31,
+        6
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        31,
+        9
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        31,
+        11
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        29,
+        2,
+        2026
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        29,
+        2,
+        1900
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        29,
+        2,
+        2100
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        1,
+        1,
+        0
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        1,
+        1,
+        -5
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        -1,
+        1
+      ],
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "date",
+      "input": [
+        "1.5",
+        1
+      ],
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "date",
+      "input": [
+        "x",
+        1
+      ],
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "date",
+      "input": [
+        1,
+        1
+      ],
+      "options": {
+        "style": "long"
+      },
+      "error": "InvalidInput"
+    },
+    {
+      "function": "currency",
+      "input": "-1",
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "currency",
+      "input": -5,
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "currency",
+      "input": "-0.01",
+      "options": {},
+      "error": "OutOfRange"
+    },
+    {
+      "function": "currency",
+      "input": "abc",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "currency",
+      "input": "",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "currency",
+      "input": "1.2.3",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "currency",
+      "input": "৳100",
+      "options": {},
+      "error": "InvalidInput"
+    },
+    {
+      "function": "currency",
+      "input": "100",
+      "options": {
+        "style": "fancy"
+      },
+      "error": "InvalidInput"
+    }
+  ]
+}

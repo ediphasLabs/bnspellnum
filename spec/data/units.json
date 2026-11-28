@@ -1,0 +1,16 @@
+{
+  "hundred": {
+    "colloquial": "শো",
+    "formal": "শত",
+    "join": "attach"
+  },
+  "thousand": "হাজার",
+  "lakh": "লাখ",
+  "crore": "কোটি",
+  "zero": "শূন্য",
+  "point": "দশমিক",
+  "negative": {
+    "formal": "ঋণাত্মক",
+    "colloquial": "মাইনাস"
+  }
+}

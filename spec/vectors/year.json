@@ -1,0 +1,169 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "year",
+  "cases": [
+    {
+      "input": 1971,
+      "options": {},
+      "expected": "উনিশশো একাত্তর"
+    },
+    {
+      "input": 1952,
+      "options": {},
+      "expected": "উনিশশো বাহান্ন"
+    },
+    {
+      "input": 1905,
+      "options": {},
+      "expected": "উনিশশো পাঁচ"
+    },
+    {
+      "input": 1900,
+      "options": {},
+      "expected": "উনিশশো"
+    },
+    {
+      "input": 1947,
+      "options": {},
+      "expected": "উনিশশো সাতচল্লিশ"
+    },
+    {
+      "input": 1999,
+      "options": {},
+      "expected": "উনিশশো নিরানব্বই"
+    },
+    {
+      "input": 1100,
+      "options": {},
+      "expected": "এগারোশো"
+    },
+    {
+      "input": 1101,
+      "options": {},
+      "expected": "এগারোশো এক"
+    },
+    {
+      "input": 1200,
+      "options": {},
+      "expected": "বারোশো"
+    },
+    {
+      "input": 1757,
+      "options": {},
+      "expected": "সতেরোশো সাতান্ন"
+    },
+    {
+      "input": 1857,
+      "options": {},
+      "expected": "আঠারোশো সাতান্ন"
+    },
+    {
+      "input": 1550,
+      "options": {},
+      "expected": "পনেরোশো পঞ্চাশ"
+    },
+    {
+      "input": 1099,
+      "options": {},
+      "expected": "এক হাজার নিরানব্বই"
+    },
+    {
+      "input": 1000,
+      "options": {},
+      "expected": "এক হাজার"
+    },
+    {
+      "input": 2000,
+      "options": {},
+      "expected": "দুই হাজার"
+    },
+    {
+      "input": 2001,
+      "options": {},
+      "expected": "দুই হাজার এক"
+    },
+    {
+      "input": 2024,
+      "options": {},
+      "expected": "দুই হাজার চব্বিশ"
+    },
+    {
+      "input": 2026,
+      "options": {},
+      "expected": "দুই হাজার ছাব্বিশ"
+    },
+    {
+      "input": 2100,
+      "options": {},
+      "expected": "দুই হাজার একশো"
+    },
+    {
+      "input": 999,
+      "options": {},
+      "expected": "নয়শো নিরানব্বই"
+    },
+    {
+      "input": 0,
+      "options": {},
+      "expected": "শূন্য"
+    },
+    {
+      "input": 1,
+      "options": {},
+      "expected": "এক"
+    },
+    {
+      "input": 10000,
+      "options": {},
+      "expected": "দশ হাজার"
+    },
+    {
+      "input": "1971",
+      "options": {},
+      "expected": "উনিশশো একাত্তর"
+    },
+    {
+      "input": "১৯৭১",
+      "options": {},
+      "expected": "উনিশশো একাত্তর"
+    },
+    {
+      "input": 1971,
+      "options": {
+        "mode": "cardinal"
+      },
+      "expected": "এক হাজার নয়শো একাত্তর"
+    },
+    {
+      "input": 1900,
+      "options": {
+        "mode": "cardinal"
+      },
+      "expected": "এক হাজার নয়শো"
+    },
+    {
+      "input": 2026,
+      "options": {
+        "mode": "cardinal"
+      },
+      "expected": "দুই হাজার ছাব্বিশ"
+    },
+    {
+      "input": 1971,
+      "options": {
+        "mode": "auto"
+      },
+      "expected": "উনিশশো একাত্তর"
+    },
+    {
+      "input": 1800,
+      "options": {},
+      "expected": "আঠারোশো"
+    },
+    {
+      "input": 1310,
+      "options": {},
+      "expected": "তেরোশো দশ"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "ordinal",
+  "cases": [
+    {
+      "input": 1,
+      "options": {},
+      "expected": "প্রথম"
+    },
+    {
+      "input": 2,
+      "options": {},
+      "expected": "দ্বিতীয়"
+    },
+    {
+      "input": 3,
+      "options": {},
+      "expected": "তৃতীয়"
+    },
+    {
+      "input": 4,
+      "options": {},
+      "expected": "চতুর্থ"
+    },
+    {
+      "input": 5,
+      "options": {},
+      "expected": "পঞ্চম"
+    },
+    {
+      "input": 6,
+      "options": {},
+      "expected": "ষষ্ঠ"
+    },
+    {
+      "input": 7,
+      "options": {},
+      "expected": "সপ্তম"
+    },
+    {
+      "input": 8,
+      "options": {},
+      "expected": "অষ্টম"
+    },
+    {
+      "input": 9,
+      "options": {},
+      "expected": "নবম"
+    },
+    {
+      "input": 10,
+      "options": {},
+      "expected": "দশম"
+    },
+    {
+      "input": 1,
+      "options": {
+        "short": true
+      },
+      "expected": "১ম"
+    },
+    {
+      "input": 2,
+      "options": {
+        "short": true
+      },
+      "expected": "২য়"
+    },
+    {
+      "input": 3,
+      "options": {
+        "short": true
+      },
+      "expected": "৩য়"
+    },
+    {
+      "input": 4,
+      "options": {
+        "short": true
+      },
+      "expected": "৪র্থ"
+    },
+    {
+      "input": 5,
+      "options": {
+        "short": true
+      },
+      "expected": "৫ম"
+    },
+    {
+      "input": 6,
+      "options": {
+        "short": true
+      },
+      "expected": "৬ষ্ঠ"
+    },
+    {
+      "input": 7,
+      "options": {
+        "short": true
+      },
+      "expected": "৭ম"
+    },
+    {
+      "input": 8,
+      "options": {
+        "short": true
+      },
+      "expected": "৮ম"
+    },
+    {
+      "input": 9,
+      "options": {
+        "short": true
+      },
+      "expected": "৯ম"
+    },
+    {
+      "input": 10,
+      "options": {
+        "short": true
+      },
+      "expected": "১০ম"
+    },
+    {
+      "input": 11,
+      "options": {},
+      "expected": "এগারোতম"
+    },
+    {
+      "input": 12,
+      "options": {},
+      "expected": "বারোতম"
+    },
+    {
+      "input": 19,
+      "options": {},
+      "expected": "উনিশতম"
+    },
+    {
+      "input": 20,
+      "options": {},
+      "expected": "বিশতম"
+    },
+    {
+      "input": 21,
+      "options": {},
+      "expected": "একুশতম"
+    },
+    {
+      "input": 50,
+      "options": {},
+      "expected": "পঞ্চাশতম"
+    },
+    {
+      "input": 99,
+      "options": {},
+      "expected": "নিরানব্বইতম"
+    },
+    {
+      "input": 100,
+      "options": {},
+      "expected": "একশোতম"
+    },
+    {
+      "input": 101,
+      "options": {},
+      "expected": "একশো একতম"
+    },
+    {
+      "input": 1000,
+      "options": {},
+      "expected": "এক হাজারতম"
+    },
+    {
+      "input": 100000,
+      "options": {},
+      "expected": "এক লাখতম"
+    },
+    {
+      "input": "25",
+      "options": {},
+      "expected": "পঁচিশতম"
+    },
+    {
+      "input": "১৫",
+      "options": {},
+      "expected": "পনেরোতম"
+    },
+    {
+      "input": 11,
+      "options": {
+        "short": true
+      },
+      "expected": "১১তম"
+    },
+    {
+      "input": 21,
+      "options": {
+        "short": true
+      },
+      "expected": "২১তম"
+    },
+    {
+      "input": 100,
+      "options": {
+        "short": true
+      },
+      "expected": "১০০তম"
+    },
+    {
+      "input": 2026,
+      "options": {
+        "short": true
+      },
+      "expected": "২০২৬তম"
+    },
+    {
+      "input": "০১",
+      "options": {
+        "short": true
+      },
+      "expected": "১ম"
+    },
+    {
+      "input": 1,
+      "options": {
+        "short": false
+      },
+      "expected": "প্রথম"
+    }
+  ]
+}

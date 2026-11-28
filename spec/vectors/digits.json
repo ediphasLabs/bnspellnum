@@ -1,0 +1,186 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "to_bn_digits",
+  "cases": [
+    {
+      "function": "to_bn_digits",
+      "input": "2026",
+      "options": {},
+      "expected": "২০২৬"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "0123456789",
+      "options": {},
+      "expected": "০১২৩৪৫৬৭৮৯"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "",
+      "options": {},
+      "expected": ""
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "abc",
+      "options": {},
+      "expected": "abc"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "12,50,000.75",
+      "options": {},
+      "expected": "১২,৫০,০০০.৭৫"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "-42",
+      "options": {},
+      "expected": "-৪২"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "Tk 1250 only",
+      "options": {},
+      "expected": "Tk ১২৫০ only"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "২০২৬",
+      "options": {},
+      "expected": "২০২৬"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "1২3",
+      "options": {},
+      "expected": "১২৩"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "ফোন: 01711-000000",
+      "options": {},
+      "expected": "ফোন: ০১৭১১-০০০০০০"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "a1b2c3",
+      "options": {},
+      "expected": "a১b২c৩"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "0",
+      "options": {},
+      "expected": "০"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "9",
+      "options": {},
+      "expected": "৯"
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "  7  ",
+      "options": {},
+      "expected": "  ৭  "
+    },
+    {
+      "function": "to_bn_digits",
+      "input": "১০ই মে 2026",
+      "options": {},
+      "expected": "১০ই মে ২০২৬"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "২০২৬",
+      "options": {},
+      "expected": "2026"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "০১২৩৪৫৬৭৮৯",
+      "options": {},
+      "expected": "0123456789"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "",
+      "options": {},
+      "expected": ""
+    },
+    {
+      "function": "to_en_digits",
+      "input": "abc",
+      "options": {},
+      "expected": "abc"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "১২,৫০,০০০.৭৫",
+      "options": {},
+      "expected": "12,50,000.75"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "-৪২",
+      "options": {},
+      "expected": "-42"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "২৮শে নভেম্বর",
+      "options": {},
+      "expected": "28শে নভেম্বর"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "2026",
+      "options": {},
+      "expected": "2026"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "১2৩",
+      "options": {},
+      "expected": "123"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "ফোন: ০১৭১১-০০০০০০",
+      "options": {},
+      "expected": "ফোন: 01711-000000"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "৳ ১২৫০",
+      "options": {},
+      "expected": "৳ 1250"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "০",
+      "options": {},
+      "expected": "0"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "৯",
+      "options": {},
+      "expected": "9"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "১ম",
+      "options": {},
+      "expected": "1ম"
+    },
+    {
+      "function": "to_en_digits",
+      "input": "  ৭  ",
+      "options": {},
+      "expected": "  7  "
+    }
+  ]
+}

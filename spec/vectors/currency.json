@@ -1,0 +1,189 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "currency",
+  "cases": [
+    {
+      "input": "1250.50",
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা"
+    },
+    {
+      "input": "1250",
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ টাকা"
+    },
+    {
+      "input": 1250,
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ টাকা"
+    },
+    {
+      "input": 0,
+      "options": {},
+      "expected": "শূন্য টাকা"
+    },
+    {
+      "input": "0.00",
+      "options": {},
+      "expected": "শূন্য টাকা"
+    },
+    {
+      "input": 1,
+      "options": {},
+      "expected": "এক টাকা"
+    },
+    {
+      "input": "0.50",
+      "options": {},
+      "expected": "পঞ্চাশ পয়সা"
+    },
+    {
+      "input": "0.5",
+      "options": {},
+      "expected": "পঞ্চাশ পয়সা"
+    },
+    {
+      "input": "0.01",
+      "options": {},
+      "expected": "এক পয়সা"
+    },
+    {
+      "input": "0.99",
+      "options": {},
+      "expected": "নিরানব্বই পয়সা"
+    },
+    {
+      "input": "1.05",
+      "options": {},
+      "expected": "এক টাকা পাঁচ পয়সা"
+    },
+    {
+      "input": "1.005",
+      "options": {},
+      "expected": "এক টাকা এক পয়সা"
+    },
+    {
+      "input": "1.004",
+      "options": {},
+      "expected": "এক টাকা"
+    },
+    {
+      "input": "0.004",
+      "options": {},
+      "expected": "শূন্য টাকা"
+    },
+    {
+      "input": "0.005",
+      "options": {},
+      "expected": "এক পয়সা"
+    },
+    {
+      "input": "0.995",
+      "options": {},
+      "expected": "এক টাকা"
+    },
+    {
+      "input": "0.999",
+      "options": {},
+      "expected": "এক টাকা"
+    },
+    {
+      "input": "99.995",
+      "options": {},
+      "expected": "একশো টাকা"
+    },
+    {
+      "input": "9999999.999",
+      "options": {},
+      "expected": "এক কোটি টাকা"
+    },
+    {
+      "input": "1.10",
+      "options": {},
+      "expected": "এক টাকা দশ পয়সা"
+    },
+    {
+      "input": "1.1",
+      "options": {},
+      "expected": "এক টাকা দশ পয়সা"
+    },
+    {
+      "input": "12,50,000.25",
+      "options": {},
+      "expected": "বারো লাখ পঞ্চাশ হাজার টাকা পঁচিশ পয়সা"
+    },
+    {
+      "input": "১২৫০.৫০",
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা"
+    },
+    {
+      "input": "10000000",
+      "options": {},
+      "expected": "এক কোটি টাকা"
+    },
+    {
+      "input": "1000000000000",
+      "options": {},
+      "expected": "এক লাখ কোটি টাকা"
+    },
+    {
+      "input": "1.249",
+      "options": {},
+      "expected": "এক টাকা পঁচিশ পয়সা"
+    },
+    {
+      "input": "2.675",
+      "options": {},
+      "expected": "দুই টাকা আটষট্টি পয়সা"
+    },
+    {
+      "input": "1250",
+      "options": {
+        "cheque": true
+      },
+      "expected": "এক হাজার দুইশো পঞ্চাশ টাকা মাত্র"
+    },
+    {
+      "input": "1250.50",
+      "options": {
+        "cheque": true
+      },
+      "expected": "এক হাজার দুইশো পঞ্চাশ টাকা পঞ্চাশ পয়সা মাত্র"
+    },
+    {
+      "input": "0.75",
+      "options": {
+        "cheque": true
+      },
+      "expected": "পঁচাত্তর পয়সা মাত্র"
+    },
+    {
+      "input": "1250",
+      "options": {
+        "style": "formal"
+      },
+      "expected": "এক হাজার দুইশত পঞ্চাশ টাকা"
+    },
+    {
+      "input": "150000",
+      "options": {
+        "cheque": true
+      },
+      "expected": "এক লাখ পঞ্চাশ হাজার টাকা মাত্র"
+    },
+    {
+      "input": "-0",
+      "options": {},
+      "expected": "শূন্য টাকা"
+    },
+    {
+      "input": "1250.50",
+      "options": {
+        "cheque": true,
+        "style": "formal"
+      },
+      "expected": "এক হাজার দুইশত পঞ্চাশ টাকা পঞ্চাশ পয়সা মাত্র"
+    }
+  ]
+}

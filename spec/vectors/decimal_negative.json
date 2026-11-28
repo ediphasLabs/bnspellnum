@@ -1,0 +1,175 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "words",
+  "cases": [
+    {
+      "input": "3.25",
+      "options": {},
+      "expected": "তিন দশমিক দুই পাঁচ"
+    },
+    {
+      "input": "1.50",
+      "options": {},
+      "expected": "এক দশমিক পাঁচ শূন্য"
+    },
+    {
+      "input": "0.5",
+      "options": {},
+      "expected": "শূন্য দশমিক পাঁচ"
+    },
+    {
+      "input": "0.05",
+      "options": {},
+      "expected": "শূন্য দশমিক শূন্য পাঁচ"
+    },
+    {
+      "input": "10.01",
+      "options": {},
+      "expected": "দশ দশমিক শূন্য এক"
+    },
+    {
+      "input": "0.0",
+      "options": {},
+      "expected": "শূন্য দশমিক শূন্য"
+    },
+    {
+      "input": "3.14159",
+      "options": {},
+      "expected": "তিন দশমিক এক চার এক পাঁচ নয়"
+    },
+    {
+      "input": "100.10",
+      "options": {},
+      "expected": "একশো দশমিক এক শূন্য"
+    },
+    {
+      "input": "1,250.75",
+      "options": {},
+      "expected": "এক হাজার দুইশো পঞ্চাশ দশমিক সাত পাঁচ"
+    },
+    {
+      "input": "৩.২৫",
+      "options": {},
+      "expected": "তিন দশমিক দুই পাঁচ"
+    },
+    {
+      "input": "12.000",
+      "options": {},
+      "expected": "বারো দশমিক শূন্য শূন্য শূন্য"
+    },
+    {
+      "input": "99.99",
+      "options": {},
+      "expected": "নিরানব্বই দশমিক নয় নয়"
+    },
+    {
+      "input": "200.5",
+      "options": {
+        "style": "formal"
+      },
+      "expected": "দুইশত দশমিক পাঁচ"
+    },
+    {
+      "input": -1,
+      "options": {},
+      "expected": "ঋণাত্মক এক"
+    },
+    {
+      "input": -5,
+      "options": {},
+      "expected": "ঋণাত্মক পাঁচ"
+    },
+    {
+      "input": "-42",
+      "options": {},
+      "expected": "ঋণাত্মক বিয়াল্লিশ"
+    },
+    {
+      "input": -100,
+      "options": {},
+      "expected": "ঋণাত্মক একশো"
+    },
+    {
+      "input": -1250000,
+      "options": {},
+      "expected": "ঋণাত্মক বারো লাখ পঞ্চাশ হাজার"
+    },
+    {
+      "input": "-3.25",
+      "options": {},
+      "expected": "ঋণাত্মক তিন দশমিক দুই পাঁচ"
+    },
+    {
+      "input": "-0.5",
+      "options": {},
+      "expected": "ঋণাত্মক শূন্য দশমিক পাঁচ"
+    },
+    {
+      "input": -7,
+      "options": {
+        "negative_style": "colloquial"
+      },
+      "expected": "মাইনাস সাত"
+    },
+    {
+      "input": "-2.5",
+      "options": {
+        "negative_style": "colloquial"
+      },
+      "expected": "মাইনাস দুই দশমিক পাঁচ"
+    },
+    {
+      "input": -200,
+      "options": {
+        "style": "formal"
+      },
+      "expected": "ঋণাত্মক দুইশত"
+    },
+    {
+      "input": -200,
+      "options": {
+        "style": "formal",
+        "negative_style": "colloquial"
+      },
+      "expected": "মাইনাস দুইশত"
+    },
+    {
+      "input": -200,
+      "options": {
+        "style": "colloquial",
+        "negative_style": "formal"
+      },
+      "expected": "ঋণাত্মক দুইশো"
+    },
+    {
+      "input": "-0",
+      "options": {},
+      "expected": "শূন্য"
+    },
+    {
+      "input": "-0.00",
+      "options": {},
+      "expected": "শূন্য দশমিক শূন্য শূন্য"
+    },
+    {
+      "input": "-000",
+      "options": {},
+      "expected": "শূন্য"
+    },
+    {
+      "input": "-9223372036854775808",
+      "options": {},
+      "expected": "ঋণাত্মক বিরানব্বই হাজার দুইশো তেত্রিশ কোটি বাহাত্তর লাখ তিন হাজার ছয়শো পঁচাশি কোটি সাতচল্লিশ লাখ পঁচাত্তর হাজার আটশো আট"
+    },
+    {
+      "input": "-১০",
+      "options": {},
+      "expected": "ঋণাত্মক দশ"
+    },
+    {
+      "input": " -1,000.5 ",
+      "options": {},
+      "expected": "ঋণাত্মক এক হাজার দশমিক পাঁচ"
+    }
+  ]
+}

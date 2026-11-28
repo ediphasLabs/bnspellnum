@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bnspellnum"
+version = "0.1.0"
+description = "Spell out numbers in Bangla: words, currency (taka/paisa), ordinals, years and dates. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ediphas Labs" }]
+requires-python = ">=3.9"
+keywords = ["bangla", "bengali", "numbers", "number-to-words", "taka", "i18n", "nlp"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Bengali",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Internationalization",
+  "Topic :: Software Development :: Localization",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/ediphasLabs/bnspellnum"
+Issues = "https://github.com/ediphasLabs/bnspellnum/issues"
+Specification = "https://github.com/ediphasLabs/bnspellnum/blob/main/spec/SPEC.md"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bnspellnum"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --doctest-modules --import-mode=importlib"
+pythonpath = ["src"]

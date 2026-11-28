@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# JS
+node_modules/
+packages/js/dist/
+coverage/
+
+# PHP
+packages/php/vendor/
+packages/php/composer.lock
+.phpunit.result.cache
+.phpunit.cache/
+
+# C#
+bin/
+obj/
+*.user
+TestResults/
+
+# C++
+packages/cpp/build/
+cmake-build-*/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+plan.md

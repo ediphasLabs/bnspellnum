@@ -1,0 +1,318 @@
+{
+  "spec_version": "1.0.0-rc.1",
+  "function": "date",
+  "cases": [
+    {
+      "input": [
+        28,
+        11
+      ],
+      "options": {},
+      "expected": "আঠাশে নভেম্বর"
+    },
+    {
+      "input": [
+        1,
+        1
+      ],
+      "options": {},
+      "expected": "পহেলা জানুয়ারি"
+    },
+    {
+      "input": [
+        2,
+        2
+      ],
+      "options": {},
+      "expected": "দোসরা ফেব্রুয়ারি"
+    },
+    {
+      "input": [
+        3,
+        3
+      ],
+      "options": {},
+      "expected": "তেসরা মার্চ"
+    },
+    {
+      "input": [
+        4,
+        4
+      ],
+      "options": {},
+      "expected": "চৌঠা এপ্রিল"
+    },
+    {
+      "input": [
+        5,
+        5
+      ],
+      "options": {},
+      "expected": "পাঁচই মে"
+    },
+    {
+      "input": [
+        18,
+        6
+      ],
+      "options": {},
+      "expected": "আঠারোই জুন"
+    },
+    {
+      "input": [
+        19,
+        7
+      ],
+      "options": {},
+      "expected": "উনিশে জুলাই"
+    },
+    {
+      "input": [
+        15,
+        8
+      ],
+      "options": {},
+      "expected": "পনেরোই আগস্ট"
+    },
+    {
+      "input": [
+        20,
+        9
+      ],
+      "options": {},
+      "expected": "বিশে সেপ্টেম্বর"
+    },
+    {
+      "input": [
+        21,
+        2
+      ],
+      "options": {},
+      "expected": "একুশে ফেব্রুয়ারি"
+    },
+    {
+      "input": [
+        31,
+        10
+      ],
+      "options": {},
+      "expected": "একত্রিশে অক্টোবর"
+    },
+    {
+      "input": [
+        16,
+        12
+      ],
+      "options": {},
+      "expected": "ষোলোই ডিসেম্বর"
+    },
+    {
+      "input": [
+        26,
+        3
+      ],
+      "options": {},
+      "expected": "ছাব্বিশে মার্চ"
+    },
+    {
+      "input": [
+        29,
+        2
+      ],
+      "options": {},
+      "expected": "উনত্রিশে ফেব্রুয়ারি"
+    },
+    {
+      "input": [
+        10,
+        1
+      ],
+      "options": {},
+      "expected": "দশই জানুয়ারি"
+    },
+    {
+      "input": [
+        16,
+        12,
+        1971
+      ],
+      "options": {},
+      "expected": "ষোলোই ডিসেম্বর উনিশশো একাত্তর"
+    },
+    {
+      "input": [
+        26,
+        3,
+        1971
+      ],
+      "options": {},
+      "expected": "ছাব্বিশে মার্চ উনিশশো একাত্তর"
+    },
+    {
+      "input": [
+        28,
+        11,
+        2026
+      ],
+      "options": {},
+      "expected": "আঠাশে নভেম্বর দুই হাজার ছাব্বিশ"
+    },
+    {
+      "input": [
+        29,
+        2,
+        2000
+      ],
+      "options": {},
+      "expected": "উনত্রিশে ফেব্রুয়ারি দুই হাজার"
+    },
+    {
+      "input": [
+        29,
+        2,
+        2024
+      ],
+      "options": {},
+      "expected": "উনত্রিশে ফেব্রুয়ারি দুই হাজার চব্বিশ"
+    },
+    {
+      "input": [
+        1,
+        1,
+        2001
+      ],
+      "options": {},
+      "expected": "পহেলা জানুয়ারি দুই হাজার এক"
+    },
+    {
+      "input": [
+        28,
+        11
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "২৮শে নভেম্বর"
+    },
+    {
+      "input": [
+        1,
+        1
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "১লা জানুয়ারি"
+    },
+    {
+      "input": [
+        2,
+        5
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "২রা মে"
+    },
+    {
+      "input": [
+        3,
+        6
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "৩রা জুন"
+    },
+    {
+      "input": [
+        4,
+        7
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "৪ঠা জুলাই"
+    },
+    {
+      "input": [
+        5,
+        8
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "৫ই আগস্ট"
+    },
+    {
+      "input": [
+        18,
+        9
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "১৮ই সেপ্টেম্বর"
+    },
+    {
+      "input": [
+        19,
+        10
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "১৯শে অক্টোবর"
+    },
+    {
+      "input": [
+        31,
+        12
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "৩১শে ডিসেম্বর"
+    },
+    {
+      "input": [
+        1,
+        1,
+        2026
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "১লা জানুয়ারি ২০২৬"
+    },
+    {
+      "input": [
+        16,
+        12,
+        1971
+      ],
+      "options": {
+        "style": "short"
+      },
+      "expected": "১৬ই ডিসেম্বর ১৯৭১"
+    },
+    {
+      "input": [
+        21,
+        2
+      ],
+      "options": {
+        "style": "spoken"
+      },
+      "expected": "একুশে ফেব্রুয়ারি"
+    },
+    {
+      "input": [
+        "২১",
+        "২"
+      ],
+      "options": {},
+      "expected": "একুশে ফেব্রুয়ারি"
+    }
+  ]
+}
